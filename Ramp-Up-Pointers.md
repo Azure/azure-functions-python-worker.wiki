@@ -5,9 +5,9 @@ All encompassing overview - [Azure Functions](https://github.com/Azure/Azure-Fun
 MS Ignite 2017 Session - [Day in the life of an Azure serverless developer](https://azure.microsoft.com/en-us/resources/videos/microsoft-ignite-2017-a-day-in-the-life-of-an-azure-serverless-developer/)
 
 ### Relevant Repositories
-- [Azure WebJobs SDK script](https://github.com/Azure/azure-webjobs-sdk-script/) - Azure Functions runtime
-- [Azure Functions CLI](https://github.com/Azure/azure-functions-cli) - Functions core tools
-- [Azure Functions templates](https://github.com/azure/azure-webjobs-sdk-templates) - Templates that show up the portal
+[Azure WebJobs SDK script](https://github.com/Azure/azure-webjobs-sdk-script/) - Azure Functions runtime
+[Azure Functions CLI](https://github.com/Azure/azure-functions-cli) - Functions core tools
+[Azure Functions templates](https://github.com/azure/azure-webjobs-sdk-templates) - Templates that show up the portal
 
 ### Language Extensibility 
 - [Extensibility Planning](https://github.com/Azure/azure-webjobs-sdk-script/issues/1319)

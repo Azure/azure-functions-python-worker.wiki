@@ -3,7 +3,7 @@ Overview - [Azure Functions](https://github.com/Azure/Azure-Functions/blob/maste
 ### Relevant Repositories
 - [Azure WebJobs SDK script](https://github.com/Azure/azure-webjobs-sdk-script/) - Azure Functions runtime
 - [Azure Functions CLI](https://github.com/Azure/azure-functions-cli) - Functions core tools
-- [Azure Functions templates](https://github.com/azure/azure-webjobs-sdk-templates) - Templates that show up the Azure Functions portal
+- [Azure Functions templates](https://github.com/azure/azure-webjobs-sdk-templates) - Templates that show up the portal
 
 ### Language Extensibility 
 - [Extensibility Planning](https://github.com/Azure/azure-webjobs-sdk-script/issues/1319)

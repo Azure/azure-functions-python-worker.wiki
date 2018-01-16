@@ -1,6 +1,7 @@
 ### Azure Functions
+
 All encompassing overview - [Azure Functions](https://github.com/Azure/Azure-Functions/blob/master/readme.md)
-MS Ignite 2017 Session - [A day in the life of an Azure serverless developer](https://azure.microsoft.com/en-us/resources/videos/microsoft-ignite-2017-a-day-in-the-life-of-an-azure-serverless-developer/)
+MS Ignite 2017 Session - [Day in the life of an Azure serverless developer](https://azure.microsoft.com/en-us/resources/videos/microsoft-ignite-2017-a-day-in-the-life-of-an-azure-serverless-developer/)
 
 ### Relevant Repositories
 - [Azure WebJobs SDK script](https://github.com/Azure/azure-webjobs-sdk-script/) - Azure Functions runtime

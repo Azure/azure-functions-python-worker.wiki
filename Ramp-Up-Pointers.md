@@ -7,7 +7,7 @@ Overview - [Azure Functions](https://github.com/Azure/Azure-Functions/blob/maste
 
 ### Language Extensibility 
 - [Extensibility Planning](https://github.com/Azure/azure-webjobs-sdk-script/issues/1319)
-- [Language Workers](https://github.com/Azure/azure-webjobs-sdk-script/wiki/Language-Extensibility)
+- [Language Worker Spec](https://github.com/Azure/azure-webjobs-sdk-script/wiki/Language-Extensibility)
 
 ### Other language worker implementations
 - [JavaScript Worker](https://github.com/Azure/azure-functions-nodejs-worker)

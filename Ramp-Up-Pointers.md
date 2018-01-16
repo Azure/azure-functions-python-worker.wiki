@@ -1,4 +1,4 @@
-[Azure Functions Overview](https://github.com/Azure/Azure-Functions/blob/master/readme.md)
+Overview - [Azure Functions](https://github.com/Azure/Azure-Functions/blob/master/readme.md)
 
 ### Relevant Repositories
 - [Azure WebJobs SDK script](https://github.com/Azure/azure-webjobs-sdk-script/) - Azure Functions runtime

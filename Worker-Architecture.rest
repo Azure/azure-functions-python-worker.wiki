@@ -1,6 +1,3 @@
-Worker Architecture
--------------------
-
 The Python Worker is an asynchronous gRPC client controlled by the WebHost.  The worker manages loading and execution of Python functions, as well as providing convenient Python wrappers for Azure Functions data types.  Python worker is built on top of the `asyncio <https://docs.python.org/3/library/asyncio.html>`_ module.
 
 The following diagram shows the core building blocks of the worker:

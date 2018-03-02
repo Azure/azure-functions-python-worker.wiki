@@ -105,3 +105,31 @@ $ cd azure-functions-python-worker
 ```shell
 $ python -m azure.worker.testutils
 ```
+
+
+Building docs
+-------------
+
+1. Activate the dev virtual environment:
+
+```shell
+$ source worker_env/bin/activate
+```
+
+2. Change the directory to the root of the cloned repository / docs:
+
+```shell
+$ cd azure-functions-python-worker/docs
+```
+
+3. Ensure that `sphinx` package is installed:
+
+```shell
+$ pip install sphinx
+```
+
+4. Build the docs!
+
+```shell
+$ make html
+```

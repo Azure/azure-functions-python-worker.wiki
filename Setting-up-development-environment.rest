@@ -9,7 +9,7 @@ Setting up development environment
 1. Clone the repository:
 
 ```shell
-$ git clone --recursive https://github.com/Azure/azure-functions-python-worker.git
+$ git clone https://github.com/Azure/azure-functions-python-worker.git
 $ git checkout dev
 ```
 

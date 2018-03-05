@@ -103,7 +103,7 @@ $ cd azure-functions-python-worker
 3. Start a local webhost:
 
 ```shell
-$ python -m azure.worker.testutils
+$ python -m azure.worker.testutils <directory-with-python-functions>
 ```
 
 

@@ -10,7 +10,6 @@ Setting up development environment
 
 ```shell
 $ git clone https://github.com/Azure/azure-functions-python-worker.git
-$ git checkout dev
 ```
 
 2. Create a virtual environment:

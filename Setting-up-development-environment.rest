@@ -51,7 +51,7 @@ dll = <path to Microsoft.Azure.WebJobs.Script.WebHost.dll>
 ```
 [azure]
 storage_key = <AzureWebJobsStorage variable>
-cosmosdb_key <CosmosDB_ConnectionString>
+cosmosdb_key = <CosmosDB_ConnectionString>
 ```
 
 7. Setup the 'azure' package in your new virtual environment

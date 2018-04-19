@@ -46,12 +46,12 @@ configuration file:
 dll = <path to Microsoft.Azure.WebJobs.Script.WebHost.dll>
 ```
 
-6. Create a test function app, obtain the `AzureWebJobsStorage` key and
-put it into `.testconfig`:
+6. Create a test function app, obtain the `AzureWebJobsStorage` key and the CosmosDB connection string and put them into `.testconfig`:
 
 ```
 [azure]
 storage_key = <AzureWebJobsStorage variable>
+cosmosdb_key <CosmosDB_ConnectionString>
 ```
 
 7. Setup the 'azure' package in your new virtual environment

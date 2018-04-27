@@ -31,7 +31,7 @@ func start
 You should be able to run and test your function locally on your machine. Once ready to deploy:
 
 1. Create a Linux FunctionApp
-2. Update the docker image from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:v2.0.11651-alpha`
+2. Update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:v2.0.11651-alpha`. This step is temporary until we update the default image used by app service
 3. Publish to your app using 
 
 ```bash
@@ -45,9 +45,9 @@ func azure functionapp publish <app name>
 The publish command will:
 
 1. Pull and run `microsoft/azure-functions-python3.6:v2.0.11651-alpha`
-2. Copy your python functions and `requirements.txt` to the container
-3. create a venv for your project named `worker_venv` under `/home/site/wwwroot`
-4. `pip install -r requirements.txt`
+2. Copy your python functions and `requirements.txt` to the running container
+3. In the container, create a venv for your project named `worker_venv` under `/home/site/wwwroot`
+4. Run `pip install -r requirements.txt` in the container
 5. Package up your functions and venv
 6. Copy package outside of container
 7. [ZipDeploy](https://github.com/projectkudu/kudu/wiki/Deploying-from-a-zip-file) your package.

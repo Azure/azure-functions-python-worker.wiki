@@ -3,7 +3,7 @@
 - Python 3.6.*
 - func `>= 2.0.1-beta.26` (https://ci.appveyor.com/project/appsvc/azure-functions-cli/build/2.0.1.282/artifacts)
 
-### Setup:
+### Local Setup:
 
 ```bash
 # Create a venv to use
@@ -26,6 +26,8 @@ pip freeze > requirements.txt
 
 func start
 ```
+### Publishing to Azure:
+
 You should be able to run and test your function locally on your machine. Once ready to deploy:
 
 1. Create a Linux FunctionApp

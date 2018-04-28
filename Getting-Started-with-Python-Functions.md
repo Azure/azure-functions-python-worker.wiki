@@ -7,19 +7,19 @@
 
 ```bash
 # Create a venv to use
-python -m -venv functions_venv
+python3.6 -m venv functions_venv
 
 # activate
-# For Bash
+## For Bash
 source functions_venv/bin/activate
 
-# For cmd
+## For cmd
 functions_venv\bin\activate.bat
 
-# For powershell
+## For powershell
 .\functions_venvbin\activate.ps1
 
-
+# Create project
 mkdir python-functions
 cd python-functions
 func init . --worker-runtime python

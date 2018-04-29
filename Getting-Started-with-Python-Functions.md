@@ -1,7 +1,7 @@
 ### Prerequisites: 
 
 - Python 3.6.*
-- func `>= 2.0.1-beta.26`  (This hasn't been released yet, but you can get a build from [here for your platform](https://ci.appveyor.com/project/appsvc/azure-functions-cli/branch/master/artifacts))
+- func `>= 2.0.1-beta.26`  (This hasn't been released yet, but you can get a build from [here for your platform](https://ci.appveyor.com/project/appsvc/azure-functions-cli/build/2.0.1.294/artifacts))
 
 ### Local Setup:
 

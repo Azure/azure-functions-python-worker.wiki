@@ -1,1 +1,1 @@
-Details moved to [Getting started using Azure Functions Core Tools](https://github.com/Azure/azure-functions-docker-python-sample/wiki/Getting-started-using-Azure-Functions-Core-Tools). Please create an issue to request access if you're unable to access the link.
+Details moved to [Getting started using Azure Functions Core Tools](https://github.com/Azure/azure-functions-docker-python-sample/wiki/Getting-started-using-Azure-Functions-Core-Tools). Please create an issue to request permissions if you're unable to access the link.

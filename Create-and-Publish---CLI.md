@@ -1,0 +1,107 @@
+## Prerequisites: 
+
+- [Python 3.6.4](https://www.python.org/downloads/) or above
+- func `>= 2.0.1-beta.26`  (This hasn't been released yet, but you can get a build from [here for your platform](https://ci.appveyor.com/project/appsvc/azure-functions-cli/build/2.0.1.300/artifacts))
+- [Docker](https://docs.docker.com/install/) (required for publishing only)
+
+## Work in a virtual environment
+It is recommended to use a [virtual environment](https://docs.python.org/3/library/venv.html) for your Python projects. To create and activate a virtual environment, run the following commands in your terminal window or command prompt - 
+
+```bash
+# 1. Create a venv to use
+python3.6 -m venv func_env
+
+# 2. Activate
+
+## For Bash
+source func_env/bin/activate
+
+## For cmd
+func_env\bin\activate.bat
+
+## For powershell
+.\func_envbin\activate.ps1
+```
+
+## Create a local Functions project
+When running locally, a Functions project is a directory that has the files [host.json](https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/azure-functions/functions-host-json.md) and [local.settings.json](https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/azure-functions/functions-run-local.md#local-settings-file). This directory is the equivalent of a function app in Azure. To learn more about the Azure Functions folder structure, see the [Azure Functions developers guide](https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/azure-functions/functions-reference.md#folder-structure).
+
+```bash
+func init MyFunctionProj --worker-runtime python
+```
+The output looks like the following example:
+```bash
+Writing .gitignore
+Writing host.json
+Writing local.settings.json
+Created launch.json
+Initialized empty Git repository in D:/Code/Playground/MyFunctionProj/.git/
+```
+
+## Create a function
+
+To create a function, run the following command:
+
+```bash
+func new
+```
+To use third party modules or Python libraries within your code, `pip install` them to your environment. 
+```
+# Install using pip
+pip install SomePackage
+```
+
+## Run functions locally
+
+To run a Functions project, run the Functions host. The host enables triggers for all functions in the project:
+```bash
+func host start
+```
+
+When the Functions host starts, it outputs the URL of HTTP-triggered functions:
+```bash
+Found the following functions:
+Host.Functions.MyHttpTrigger
+
+Job host started
+Http Function MyHttpTrigger: http://localhost:7071/api/MyHttpTrigger
+```
+
+### Publish to Azure
+
+On Azure, you can publish to Linux Function Apps only. 
+
+Once ready to deploy:
+
+1. To publish all dependencies, generate the requirement file for your project:
+```
+pip freeze > requirements.txt
+```
+
+2. Create a **Linux** (not Docker) FunctionApp on Azure 
+
+![peek 2018-04-27 17-41](https://user-images.githubusercontent.com/645740/39389947-ae6d51b2-4a42-11e8-841f-196becee23bf.gif)
+
+3. Update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:dev-nightly`. This step is temporary until we update the default image used by app service
+
+![peek 2018-04-27 17-43](https://user-images.githubusercontent.com/645740/39389948-ae8cdc94-4a42-11e8-9e8e-7a2caa1ac9fb.gif)
+
+4. Publish to your app using 
+
+```bash
+func azure login
+# Set your subscription if you have more than one
+func azure account set <subscription id>
+func azure functionapp publish <app name>
+```
+**Note**: If you need `sudo` to run docker commands, you'll need to run the publish command with `sudo` or as whatever user you use for docker.
+
+Behind the scenes the publish command will:
+
+1. Pull and run `microsoft/azure-functions-python3.6:v2.0.11651-alpha`
+2. Copy your python functions and `requirements.txt` to the running container
+3. In the container, create a venv for your project named `worker_venv` under `/home/site/wwwroot`
+4. Run `pip install -r requirements.txt` in the container
+5. Package up your functions and venv
+6. Copy package outside of container
+7. [ZipDeploy](https://github.com/projectkudu/kudu/wiki/Deploying-from-a-zip-file) your package.

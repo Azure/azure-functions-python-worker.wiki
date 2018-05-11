@@ -80,7 +80,7 @@ pip freeze > requirements.txt
 
 2. Create a **Linux** (not Docker) FunctionApp on Azure 
 
-![peek 2018-04-27 17-41](https://user-images.githubusercontent.com/645740/39389947-ae6d51b2-4a42-11e8-841f-196becee23bf.gif)
+![](https://astayimages.blob.core.windows.net/doc-images/linux.png)
 
 3. Update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:dev-nightly`. This step is temporary until we update the default image used by app service
 

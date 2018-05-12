@@ -80,7 +80,7 @@ Once the package is installed, you can simply `import` it to use in the Python f
 import SomePackage
 ```
 
-## Register binding extensions
+## Use bindings
 
 **TBD** (Not required for HTTP, Webhook, Blob, Queue and Timer triggers/bindings.)
 

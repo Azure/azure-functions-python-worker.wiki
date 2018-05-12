@@ -69,9 +69,15 @@ func new --template "Http Trigger" --name MyHttpTrigger
 ## Install and use packages
 
 To use third party modules or Python libraries within your code, `pip install` them to your environment. 
-```
+```bash
 # Install using pip
 pip install SomePackage
+```
+
+Once the package is installed, you can simply `import` it to use in your Python code.
+```Python
+# __init__.py
+import SomePackage
 ```
 
 ## Run functions locally

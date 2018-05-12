@@ -43,6 +43,8 @@ Writing /Users/asavaritayal/MyFunctionProj/.vscode/extensions.json
 Initialized empty Git repository in /Users/asavaritayal/MyFunctionProj/.git/
 ```
 
+To create the project without a local Git repository, use the `--no-source-control [-n]` option.
+
 ## Create a function
 
 To create a function, run the following command:

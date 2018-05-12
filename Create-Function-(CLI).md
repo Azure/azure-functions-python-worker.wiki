@@ -82,7 +82,9 @@ import SomePackage
 
 ## Use bindings
 
-**TBD** (Not required for HTTP, Webhook, Blob, Queue and Timer triggers/bindings.)
+- HTTP and Webhook triggers don't require any additional setup. 
+
+- Blob, Timer and Queue bindings require a storage account. To connect your storage account, obtain the connection string and use it to set the value of `AzureWebJobsStorage` as an environment variable. 
 
 ## Run functions locally
 
@@ -136,7 +138,9 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 ![docker-python](https://user-images.githubusercontent.com/645740/39389948-ae8cdc94-4a42-11e8-9e8e-7a2caa1ac9fb.gif)
 
-5. Publish to Azure
+5. Use the Function App settings to set any environment variables in Azure. (For example, the `AzureWebJobsStorage` connection string.)
+
+6. Publish to Azure
 
 ```bash
 # Log into your Azure account

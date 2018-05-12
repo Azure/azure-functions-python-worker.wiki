@@ -80,6 +80,10 @@ Once the package is installed, you can simply `import` it to use in the Python f
 import SomePackage
 ```
 
+## Register binding extensions
+
+**TBD** Required for Cosmos DB only.
+
 ## Run functions locally
 
 To run a Functions project, run the Functions host. The host enables triggers for all functions in the project:

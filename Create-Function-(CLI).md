@@ -82,7 +82,7 @@ import SomePackage
 
 ## Register binding extensions
 
-**TBD** Required for Cosmos DB only.
+**TBD** Not required for HTTP, Webhook, Blob, Queue and Timer triggers/bindings.
 
 ## Run functions locally
 

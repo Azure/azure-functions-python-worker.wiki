@@ -52,6 +52,22 @@ To create a function, run the following command:
 ```bash
 func new
 ```
+
+`func new` supports the following optional arguments:
+
+| Argument     | Description                            |
+| ------------ | -------------------------------------- |
+| **`--template -t`** | The template name. |
+| **`--name -n`** | The function name. |
+
+For example, to create an HTTP triggered function, run:
+
+```
+func new --template "Http Trigger" --name MyHttpTrigger
+```
+
+## Using Python packages
+
 To use third party modules or Python libraries within your code, `pip install` them to your environment. 
 ```
 # Install using pip

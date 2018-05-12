@@ -33,11 +33,14 @@ func init MyFunctionProj --worker-runtime python
 ```
 The output looks like the following example:
 ```bash
+Installing wheel package
+Installing azure-functions (dev) package
+Running pip freeze
 Writing .gitignore
 Writing host.json
 Writing local.settings.json
-Created launch.json
-Initialized empty Git repository in D:/Code/Playground/MyFunctionProj/.git/
+Writing /Users/asavaritayal/MyFunctionProj/.vscode/extensions.json
+Initialized empty Git repository in /Users/asavaritayal/MyFunctionProj/.git/
 ```
 
 ## Create a function

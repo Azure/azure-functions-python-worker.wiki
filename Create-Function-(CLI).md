@@ -111,20 +111,18 @@ Http Function MyHttpTrigger: http://localhost:7071/api/MyHttpTrigger
 
 # Publish to Azure
 
-On Azure, you can publish to Linux Function Apps only. 
+On Azure, you can publish Python functions to **Linux** Function Apps only. When you're ready to deploy your project, follow the steps below:
 
-Once ready to deploy:
-
-1. To publish all dependencies, generate the requirement file for your project:
-```
+1. To ensure that all dependencies are published, generate the requirement file for your project using the command below.
+```bash
 pip freeze > requirements.txt
 ```
 
-2. Create a **Linux** (not Docker) FunctionApp on Azure 
+2. Create a **Linux** (not Docker) Function App on Azure. Pick an arbitrary runtime stack for now.
 
 ![](https://astayimages.blob.core.windows.net/doc-images/linux.png)
 
-3. Update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:dev-nightly`. This step is temporary until we update the default image used by app service
+3. Update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:dev-nightly`. 
 
 ![peek 2018-04-27 17-43](https://user-images.githubusercontent.com/645740/39389948-ae8cdc94-4a42-11e8-9e8e-7a2caa1ac9fb.gif)
 

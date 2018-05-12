@@ -29,7 +29,7 @@ When running locally, a Functions project is a directory that has the files [hos
 In the terminal window or from a command prompt, run the following command to create the project and local Git repository:
 
 ```bash
-func init MyFunctionProj --worker-runtime python
+(func_env) func init MyFunctionProj --worker-runtime python
 ```
 The output looks like the following example:
 ```bash
@@ -50,7 +50,7 @@ To create the project without a local Git repository, use the `--no-source-contr
 To create a function, run the following command:
 
 ```bash
-func new
+(func_env) func new
 ```
 
 `func new` supports the following optional arguments:
@@ -63,7 +63,7 @@ func new
 For example, to create an HTTP triggered function, run:
 
 ```
-func new --template "Http Trigger" --name MyHttpTrigger
+(func_env) func new --template "Http Trigger" --name MyHttpTrigger
 ```
 
 ## Install and use packages
@@ -71,7 +71,7 @@ func new --template "Http Trigger" --name MyHttpTrigger
 To use third party modules or Python libraries within your code, `pip install` them to your environment. 
 ```bash
 # Install using pip
-pip install SomePackage
+(func_env) pip install SomePackage
 ```
 
 Once the package is installed, you can simply `import` it to use in the Python function.
@@ -84,7 +84,7 @@ import SomePackage
 
 To run a Functions project, run the Functions host. The host enables triggers for all functions in the project:
 ```bash
-func host start
+(func_env) func host start
 ```
 `func host start` supports the following options:
 

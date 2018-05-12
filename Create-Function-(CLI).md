@@ -66,7 +66,7 @@ For example, to create an HTTP triggered function, run:
 func new --template "Http Trigger" --name MyHttpTrigger
 ```
 
-## Using Python packages
+## Install and use packages
 
 To use third party modules or Python libraries within your code, `pip install` them to your environment. 
 ```

@@ -96,7 +96,7 @@ Job host started
 Http Function MyHttpTrigger: http://localhost:7071/api/MyHttpTrigger
 ```
 
-### Publish to Azure
+# Publish to Azure
 
 On Azure, you can publish to Linux Function Apps only. 
 

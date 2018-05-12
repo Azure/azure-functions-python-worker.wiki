@@ -74,7 +74,7 @@ To use third party modules or Python libraries within your code, `pip install` t
 pip install SomePackage
 ```
 
-Once the package is installed, you can simply `import` it to use in your Python code.
+Once the package is installed, you can simply `import` it to use in the Python function.
 ```Python
 # __init__.py
 import SomePackage

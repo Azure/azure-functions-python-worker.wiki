@@ -148,7 +148,6 @@ func azure account set <subscription id>
 
 # Publish to the function app created in step 2
 # App name can also be obtained from the URL - https://{app name}.azurewebsites.net
-
 func azure functionapp publish <app name>
 
 ```

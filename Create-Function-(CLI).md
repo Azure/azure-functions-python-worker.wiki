@@ -128,7 +128,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 > :construction: This is a temporary step and will not be required post-preview. :construction:
 
-![](https://astayimages.blob.core.windows.net/doc-images/linux-python.gif)
+![linux-python](https://user-images.githubusercontent.com/8435148/39961897-4fd3b826-560e-11e8-824d-22859143cd62.gif)
 
 4. Follow the gif below to update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:dev-nightly`. 
 

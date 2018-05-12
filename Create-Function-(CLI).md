@@ -124,13 +124,19 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 ![](https://astayimages.blob.core.windows.net/doc-images/linux.png)
 
-3. Follow the gif below to update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:dev-nightly`. 
+3. Follow the gif below to set the `FUNCTIONS_WORKER_RUNTIME` app setting to `python`.
+
+> :construction: This is a temporary step and will not be required post-preview. :construction:
+
+![](https://astayimages.blob.core.windows.net/doc-images/linux-python.gif)
+
+4. Follow the gif below to update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:dev-nightly`. 
 
 > :construction: This is a temporary step and will not be required post-preview. :construction:
 
 ![peek 2018-04-27 17-43](https://user-images.githubusercontent.com/645740/39389948-ae8cdc94-4a42-11e8-9e8e-7a2caa1ac9fb.gif)
 
-4. Publish to your app using 
+5. Publish to your app using 
 
 ```bash
 func azure login

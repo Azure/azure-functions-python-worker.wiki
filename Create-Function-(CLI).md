@@ -2,7 +2,7 @@
 
 - [Python 3.6.4](https://www.python.org/downloads/) or above
 - func `>= 2.0.1-beta.26`  (This hasn't been released yet, but you can get a build from [here for your platform](https://ci.appveyor.com/project/appsvc/azure-functions-cli/build/2.0.1.300/artifacts))
-- [Docker](https://docs.docker.com/install/) (required for publishing only)
+- [Docker](https://docs.docker.com/install/) (required for publishing to Azure)
 
 ## Work in a virtual environment
 It is recommended to use a [virtual environment](https://docs.python.org/3/library/venv.html) for your Python projects. To create and activate a virtual environment, run the following commands in your terminal window or command prompt - 

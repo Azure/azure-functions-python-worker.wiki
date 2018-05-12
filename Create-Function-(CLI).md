@@ -26,6 +26,8 @@ func_env\bin\activate.bat
 ## Create a local Functions project
 When running locally, a Functions project is a directory that has the files [host.json](https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/azure-functions/functions-host-json.md) and [local.settings.json](https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/azure-functions/functions-run-local.md#local-settings-file). This directory is the equivalent of a function app in Azure. To learn more about the Azure Functions folder structure, see the [Azure Functions developers guide](https://github.com/MicrosoftDocs/azure-docs/blob/master/articles/azure-functions/functions-reference.md#folder-structure).
 
+In the terminal window or from a command prompt, run the following command to create the project and local Git repository:
+
 ```bash
 func init MyFunctionProj --worker-runtime python
 ```

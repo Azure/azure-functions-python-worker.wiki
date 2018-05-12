@@ -115,7 +115,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 1. To ensure that all dependencies are published, generate the requirement file for your project using the command below.
 ```bash
-pip freeze > requirements.txt
+(func_env) pip freeze > requirements.txt
 ```
 
 2. Create a **Linux** (not Docker) Function App on Azure. Pick an arbitrary runtime stack for now.

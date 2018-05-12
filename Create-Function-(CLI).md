@@ -122,7 +122,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 > :construction: Pick an arbitrary `Runtime Stack` for your app. Once available in preview, `Python` will be available as an explicit option in the drop-down. :construction:
 
-![](https://astayimages.blob.core.windows.net/doc-images/linux.png)
+![]()
 
 3. Follow the gif below to set the `FUNCTIONS_WORKER_RUNTIME` app setting to `python`.
 
@@ -134,7 +134,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 > :construction: This is a temporary step and will not be required post-preview. :construction:
 
-![peek 2018-04-27 17-43](https://user-images.githubusercontent.com/645740/39389948-ae8cdc94-4a42-11e8-9e8e-7a2caa1ac9fb.gif)
+![linux-python](https://user-images.githubusercontent.com/8435148/39961897-4fd3b826-560e-11e8-824d-22859143cd62.gif)
 
 5. Publish to your app using 
 

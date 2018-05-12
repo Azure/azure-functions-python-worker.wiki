@@ -120,7 +120,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 2. Create a **Linux** (not Docker) Function App on Azure. 
 
-> :construction: Pick an arbitrary `Runtime Stack` for your app. Once available in preview, `Python` will be available as an explicit option in the runtime stack drop-down. :construction:
+> :construction: Pick an arbitrary `Runtime Stack` for your app. Once available in preview, `Python` will be available as an explicit option in the drop-down. :construction:
 
 ![](https://astayimages.blob.core.windows.net/doc-images/linux.png)
 

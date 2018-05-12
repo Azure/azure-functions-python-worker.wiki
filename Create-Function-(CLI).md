@@ -136,22 +136,22 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 ![docker-python](https://user-images.githubusercontent.com/645740/39389948-ae8cdc94-4a42-11e8-9e8e-7a2caa1ac9fb.gif)
 
-5. Publish to your app using 
+5. Publish to Azure
 
 ```bash
+# Log into your Azure account
 func azure login
+
 # Set your subscription if you have more than one
+func azure subscriptions list
 func azure account set <subscription id>
+
+# Publish to the function app created in step 2
+# App name can also be obtained from the URL - https://{app name}.azurewebsites.net
+
 func azure functionapp publish <app name>
+
 ```
 **Note**: If you need `sudo` to run docker commands, you'll need to run the publish command with `sudo` or as whatever user you use for docker.
 
-Behind the scenes the publish command will:
-
-1. Pull and run `microsoft/azure-functions-python3.6:v2.0.11651-alpha`
-2. Copy your python functions and `requirements.txt` to the running container
-3. In the container, create a venv for your project named `worker_venv` under `/home/site/wwwroot`
-4. Run `pip install -r requirements.txt` in the container
-5. Package up your functions and venv
-6. Copy package outside of container
-7. [ZipDeploy](https://github.com/projectkudu/kudu/wiki/Deploying-from-a-zip-file) your package.
+_Behind the scenes the publish command will pull and run the Python Functions docker image. We'll copy the `requirements.txt` file to the running container and install the required dependencies to a virtual environment. Finally we will package the virtual environment and your functions project together to [ZipDeploy](https://github.com/projectkudu/kudu/wiki/Deploying-from-a-zip-file) as a single artifact._

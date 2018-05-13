@@ -155,3 +155,4 @@ _Behind the scenes the publish command will pull and run the Python Functions do
 
 ## Known Issues
 - The publish step takes a while to build the dependencies for your Python project before deploying to Azure. We're investigating ways to optimize this.
+- Currently, Docker is required for publishing. In the future, we want to expose a docker-free path as well. 

@@ -132,7 +132,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 ![docker-python](https://user-images.githubusercontent.com/645740/39389948-ae8cdc94-4a42-11e8-9e8e-7a2caa1ac9fb.gif)
 
-5. Use the Function App settings to set any environment variables in Azure. (For example, the `AzureWebJobsStorage` connection string.)
+5. Use the Function App settings to set any environment variables in Azure. For example, the `AzureWebJobsStorage` connection string.
 
 6. Publish to Azure
 

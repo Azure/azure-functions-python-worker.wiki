@@ -152,3 +152,6 @@ func azure functionapp publish <app name>
 **Note**: If you need `sudo` to run docker commands, you'll need to run the publish command with `sudo` or as whatever user you use for docker.
 
 _Behind the scenes the publish command will pull and run the Python Functions docker image. We'll copy the `requirements.txt` file to the running container and install the required dependencies to a virtual environment. Finally we will package the virtual environment and your functions project together to [ZipDeploy](https://github.com/projectkudu/kudu/wiki/Deploying-from-a-zip-file) as a single artifact._
+
+## Known Issues
+- The publish step takes a while to build the dependencies for your Python project before deploying to Azure. We're investigating ways to optimize this.

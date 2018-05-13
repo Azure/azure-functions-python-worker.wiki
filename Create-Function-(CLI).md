@@ -58,18 +58,7 @@ To create a function, run the following command:
 (func_env) func new
 ```
 
-`func new` supports the following optional arguments:
-
-| Argument     | Description                            |
-| ------------ | -------------------------------------- |
-| **`--template -t`** | The template name. |
-| **`--name -n`** | The function name. |
-
-For example, to create an HTTP triggered function, run:
-
-```
-(func_env) func new --template "Http Trigger" --name MyHttpTrigger
-```
+You'll be prompted to pick a template and enter a name for your function.
 
 ## Install and use packages
 

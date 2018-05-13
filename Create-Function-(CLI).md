@@ -45,6 +45,11 @@ Initialized empty Git repository in /Users/asavaritayal/MyFunctionProj/.git/
 
 To create the project without a local Git repository, use the `--no-source-control [-n]` option.
 
+Now, change directory to your functions project folder. 
+```bash
+(func_env) cd MyFunctionProj
+```
+
 ## Create a function
 
 To create a function, run the following command:

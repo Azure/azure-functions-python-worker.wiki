@@ -81,9 +81,9 @@ import SomePackage
 - Blob, Timer and Queue bindings require a storage account. To connect your storage account, obtain the connection string and use it to set the value of `AzureWebJobsStorage` as an environment variable. 
 
 - To use the Cosmos DB binding, install the extension using the command below:
-```bash
-func extensions install --package Microsoft.Azure.WebJobs.Extensions.CosmosDB --version 3.0.0-beta7
-```
+  ```bash
+  func extensions install --package Microsoft.Azure.WebJobs.Extensions.CosmosDB --version 3.0.0-beta7
+  ```
 
 ## Run functions locally
 

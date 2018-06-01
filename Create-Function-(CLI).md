@@ -1,7 +1,7 @@
 ## Prerequisites: 
 
 - [Python 3.6.4](https://www.python.org/downloads/) or above
-- func `>= 2.0.1-beta.26`
+- [Azure Functions Core Tools](https://github.com/Azure/azure-functions-core-tools#installing)
 
 ## Work in a virtual environment
 It is recommended to use a [virtual environment](https://docs.python.org/3/library/venv.html) for your Python projects. To create and activate a virtual environment, run the following commands in your terminal window or command prompt - 
@@ -130,7 +130,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 ![linux-python](https://user-images.githubusercontent.com/8435148/39961897-4fd3b826-560e-11e8-824d-22859143cd62.gif)
 
-4. Follow the gif below to update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:dev-nightly`. 
+4. Follow the gif below to update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:2.0`. 
 
 > :construction: This is a temporary step and will not be required post-preview. :construction:
 

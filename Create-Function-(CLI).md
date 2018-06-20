@@ -118,27 +118,13 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 (func_env) pip freeze > requirements.txt
 ```
 
-2. Create a **Linux** (not Docker) Function App on Azure **(Note the hide key)** - [https://ms.portal.azure.com/?websitesextension_pythonFunctions=true#](https://ms.portal.azure.com/?websitesextension_pythonFunctions=true#)
-
-> :construction: Pick an arbitrary `Runtime Stack` for your app. Once available in preview, `Python` will be available as an explicit option in the drop-down. :construction:
+2. Create a **Linux** (not Docker) Function App on Azure **(Note the hide key in the URL)** - [https://ms.portal.azure.com/?websitesextension_pythonFunctions=true](https://ms.portal.azure.com/?websitesextension_pythonFunctions=true)
 
 ![](https://user-images.githubusercontent.com/8435148/39961916-ec4ed618-560e-11e8-9263-bc3558da12fe.png)
 
-3. Follow the gif below to set the `FUNCTIONS_WORKER_RUNTIME` app setting to `python`.
+3. Function app settings can also be used to set environment variables in Azure. For example, the `AzureWebJobsStorage` connection string for storage bindings.
 
-> :construction: This is a temporary step and will not be required post-preview. :construction:
-
-![linux-python](https://user-images.githubusercontent.com/8435148/39961897-4fd3b826-560e-11e8-824d-22859143cd62.gif)
-
-4. Follow the gif below to update the docker image for your linux app from `microsoft/azure-functions-runtime:v2.0.0-jessie` to `microsoft/azure-functions-python3.6:dev-nightly`. 
-
-> :construction: This is a temporary step and will not be required post-preview. :construction:
-
-![docker-python](https://user-images.githubusercontent.com/645740/39389948-ae8cdc94-4a42-11e8-9e8e-7a2caa1ac9fb.gif)
-
-5. Function app settings can also be used to set environment variables in Azure. For example, the `AzureWebJobsStorage` connection string for storage bindings.
-
-6. Publish to Azure
+4. Publish to Azure
 
 ```bash
 # Log into your Azure account

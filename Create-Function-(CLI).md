@@ -118,7 +118,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 (func_env) pip freeze > requirements.txt
 ```
 
-2. Create a **Linux** (not Docker) Function App on Azure **(Note the hide key in the URL)** - [https://ms.portal.azure.com/?websitesextension_pythonFunctions=true](https://ms.portal.azure.com/?websitesextension_pythonFunctions=true)
+2. Create a **Linux** Function App on Azure **(Note the hide key in the URL)** - [https://ms.portal.azure.com/?websitesextension_pythonFunctions=true](https://ms.portal.azure.com/?websitesextension_pythonFunctions=true)
 
 ![](https://user-images.githubusercontent.com/8435148/39961916-ec4ed618-560e-11e8-9263-bc3558da12fe.png)
 

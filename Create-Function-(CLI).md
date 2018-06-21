@@ -120,7 +120,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 2. Create a **Linux** Function App on Azure **(Note the hide key in the URL)** - [https://ms.portal.azure.com/?websitesextension_pythonFunctions=true](https://ms.portal.azure.com/?websitesextension_pythonFunctions=true)
 
-![](https://user-images.githubusercontent.com/8435148/41690386-1b554abe-74aa-11e8-89d6-f5a9a75ae035.png)
+![](https://user-images.githubusercontent.com/8435148/41698062-d681fa3c-74d0-11e8-9719-0010efe3144d.png)
 
 3. Function app settings can also be used to set environment variables in Azure. For example, the `AzureWebJobsStorage` connection string for storage bindings.
 

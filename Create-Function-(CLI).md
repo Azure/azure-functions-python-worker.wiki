@@ -61,16 +61,16 @@ You'll be prompted to pick a template and enter a name for your function.
 
 ## Install and use packages
 
-To use third party modules or Python libraries within your code, `pip install` them to your environment. 
+To use third party modules or Python libraries within your code, `pip install` them to your environment. Example - 
 ```bash
 # Install using pip
-(func_env) pip install SomePackage
+(func_env) pip install requests
 ```
 
 Once the package is installed, you can simply `import` it to use in the Python function.
 ```Python
 # __init__.py
-import SomePackage
+import requests
 ```
 
 ## Use bindings

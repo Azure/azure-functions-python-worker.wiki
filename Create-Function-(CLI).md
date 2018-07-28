@@ -1,4 +1,4 @@
-## Prerequisites: 
+## Prerequisites 
 
 - [Python 3.6.4](https://www.python.org/downloads/) or above
 - [Azure Functions Core Tools](https://github.com/Azure/azure-functions-core-tools#installing)

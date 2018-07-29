@@ -90,15 +90,6 @@ To run a Functions project, run the Functions host. The host enables triggers fo
 ```bash
 (func_env) func host start
 ```
-`func host start` supports the following options:
-
-| Option     | Description                            |
-| ------------ | -------------------------------------- |
-|**`--port -p`** | The local port to listen on. Default value: 7071. |
-| **`--cors`** | A comma-separated list of CORS origins, with no spaces. |
-| **`--debugLevel -d`** | The console trace level (off, verbose, info, warning, or error). Default: Info.|
-| **`--timeout -t`** | The timeout for the Functions host to start, in seconds. Default: 20 seconds.|
-| **`--useHttps`** | Bind to https://localhost:{port} rather than to http://localhost:{port}. By default, this option creates a trusted certificate on your computer.|
 
 When the Functions host starts, it outputs the URL of HTTP-triggered functions:
 ```bash

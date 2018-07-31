@@ -16,10 +16,10 @@ python3.6 -m venv func_env
 source func_env/bin/activate
 
 ## For cmd
-func_env\bin\activate.bat
+func_env\Scripts\activate.bat
 
 ## For powershell
-.\func_envbin\activate.ps1
+.\func_env\Scripts\activate.ps1
 ```
 
 ## Create a local Functions project

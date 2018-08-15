@@ -44,9 +44,12 @@ $ cd azure-functions-python-worker
 $ python setup.py webhost
 ```
 
-or download/build manually and then specify the full path to
-`Microsoft.Azure.WebJobs.Script.WebHost.dll` either in the
-`PYAZURE_WEBHOST_PATH` environment variable, or in the `.testconfig`
+Currently, the WebHost dependency is specified as an Appveyor artifact
+url in ``WEBHOST_URL`` in ``setup.py``.
+
+Alternatively, download/build manually and then specify the full path to
+``Microsoft.Azure.WebJobs.Script.WebHost.dll`` either in the
+``PYAZURE_WEBHOST_PATH`` environment variable, or in the ``.testconfig``
 configuration file:
 
 ```
@@ -54,12 +57,14 @@ configuration file:
 dll = <path to Microsoft.Azure.WebJobs.Script.WebHost.dll>
 ```
 
-6. Create a test function app, obtain the `AzureWebJobsStorage` key and the CosmosDB connection string and put them into `.testconfig`:
+6. Create a test function app, obtain the ``AzureWebJobsStorage`` key, and various service connection strings and put them into ``.testconfig``:
 
 ```
 [azure]
 storage_key = <AzureWebJobsStorage variable>
 cosmosdb_key = <CosmosDB_ConnectionString>
+eventhub_key = <EventHub_ConnectionString>
+servicebus_key = <ServiceBus_ConnectionString>
 ```
 
 7. Setup the 'azure' package in your new virtual environment

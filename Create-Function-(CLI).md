@@ -4,22 +4,22 @@
 - [Azure Functions Core Tools](https://github.com/Azure/azure-functions-core-tools#installing)
 
 ## Work in a virtual environment
-It is recommended to use a [virtual environment](https://docs.python.org/3/library/venv.html) for your Python projects. To create and activate a virtual environment, run the following commands in your terminal window or command prompt - 
+We require you to use a [virtual environment](https://docs.python.org/3/library/venv.html) for your Python Function App. To create and activate a virtual environment, run the following commands in your terminal window or command prompt - 
 
 ```bash
 # 1. Create a venv to use
-python3.6 -m venv func_env
+python3.6 -m venv env
 
 # 2. Activate
 
 ## For Bash
-source func_env/bin/activate
+source env/bin/activate
 
 ## For cmd
-func_env\Scripts\activate.bat
+env\Scripts\activate.bat
 
 ## For powershell
-.\func_env\Scripts\activate.ps1
+.\env\Scripts\activate.ps1
 ```
 
 ## Create a local Functions project
@@ -28,7 +28,7 @@ When running locally, a Functions project is a directory that has the files [hos
 In the terminal window or from a command prompt, run the following command to create the project and local Git repository:
 
 ```bash
-(func_env) func init MyFunctionProj --worker-runtime python
+(env) func init MyFunctionProj --worker-runtime python
 ```
 The output looks like the following example:
 ```bash
@@ -46,7 +46,7 @@ To create the project without a local Git repository, use the `--no-source-contr
 
 Now, change directory to your functions project folder. 
 ```bash
-(func_env) cd MyFunctionProj
+(env) cd MyFunctionProj
 ```
 
 ## Create a function
@@ -54,7 +54,7 @@ Now, change directory to your functions project folder.
 To create a function, run the following command:
 
 ```bash
-(func_env) func new
+(env) func new
 ```
 
 You'll be prompted to pick a template and enter a name for your function.
@@ -64,7 +64,7 @@ You'll be prompted to pick a template and enter a name for your function.
 To use third party modules or Python libraries within your code, `pip install` them to your environment. Example - 
 ```bash
 # Install using pip
-(func_env) pip install requests
+(env) pip install requests
 ```
 
 Once the package is installed, you can simply `import` it to use in the Python function.
@@ -88,7 +88,7 @@ import requests
 
 To run a Functions project, run the Functions host. The host enables triggers for all functions in the project:
 ```bash
-(func_env) func host start
+(env) func host start
 ```
 
 When the Functions host starts, it outputs the URL of HTTP-triggered functions:
@@ -106,7 +106,7 @@ On Azure, you can publish Python functions to **Linux** Function Apps only. When
 
 1. To ensure that all dependencies are published, generate the requirement file for your project using the command below.
 ```bash
-(func_env) pip freeze > requirements.txt
+(env) pip freeze > requirements.txt
 ```
 
 2. Create a **Linux** Function App on Azure **(Note the hide key in the URL)** - [https://ms.portal.azure.com/?websitesextension_pythonFunctions=true](https://ms.portal.azure.com/?websitesextension_pythonFunctions=true)
@@ -125,6 +125,6 @@ func azure account set <subscription id>
 
 # Publish to the function app created in step 2
 # App name can also be obtained from the URL - https://{app name}.azurewebsites.net
-func azure functionapp publish <app name>
+func azure functionapp publish <app name> --force
 
 ```

@@ -1,6 +1,6 @@
 ## Prerequisites 
 
-- [Python 3.6.4](https://www.python.org/downloads/) or above
+- [Python 3.6](https://www.python.org/downloads/)
 - [Azure Functions Core Tools](https://github.com/Azure/azure-functions-core-tools#installing)
 
 ## Work in a virtual environment

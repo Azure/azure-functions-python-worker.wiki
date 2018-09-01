@@ -99,32 +99,3 @@ Host.Functions.MyHttpTrigger
 Job host started
 Http Function MyHttpTrigger: http://localhost:7071/api/MyHttpTrigger
 ```
-
-# Publish to Azure
-
-On Azure, you can publish Python functions to **Linux** Function Apps only. When you're ready to deploy your project, follow the steps below:
-
-1. To ensure that all dependencies are published, generate the requirement file for your project using the command below.
-```bash
-(env) pip freeze > requirements.txt
-```
-
-2. Create a **Linux** Function App on Azure **(Note the hide key in the URL)** - [https://ms.portal.azure.com/?websitesextension_pythonFunctions=true](https://ms.portal.azure.com/?websitesextension_pythonFunctions=true)
-
-![](https://user-images.githubusercontent.com/8435148/41698062-d681fa3c-74d0-11e8-9719-0010efe3144d.png)
-
-3. Publish your app
-
-```bash
-# Log into your Azure account
-func azure login
-
-# Set your subscription if you have more than one
-func azure subscriptions list
-func azure account set <subscription id>
-
-# Publish to the function app created in step 2
-# App name can also be obtained from the URL - https://{app name}.azurewebsites.net
-func azure functionapp publish <app name> --force
-
-```

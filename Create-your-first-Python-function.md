@@ -134,7 +134,7 @@ You are now ready to publish your local functions project to the Function App in
 
 ## Deploy the function app project to Azure
 
-Using the Azure Functions Core Tools, run the following command. Replace `<app_name>` with the name of your app from the previous step.
+Using the Azure Functions Core Tools, run the following command. Replace `<app_name>` with the name of your app.
 
 ```bash
 func azure functionapp publish <app_name>

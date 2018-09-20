@@ -72,7 +72,7 @@ The folder structure for a Python Functions project looks like the following:
  | - bin
 ```
 
-There's a shared [host.json] (functions-host-json.md) file that can be used to configure the function app. Each function has its own code file and binding configuration file (function.json). Shared code should be kept in a separate folder.
+There's a shared [host.json] (https://docs.microsoft.com/en-us/azure/azure-functions/functions-host-json) file that can be used to configure the function app. Each function has its own code file and binding configuration file (function.json). Shared code should be kept in a separate folder.
 
 Binding extensions used by the Functions runtime are defined in the `extensions.csproj` file, with the actual library files in the `bin` folder. When developing locally, you must [register binding extensions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-triggers-bindings#local-development-azure-functions-core-tools) using Azure Functions Core Tools. 
 

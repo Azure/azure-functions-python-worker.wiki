@@ -119,12 +119,12 @@ Application started. Press Ctrl+C to shut down.
 
 Http Functions:
 
-        HttpTrigger: http://localhost:7071/api/HttpTriggerPython
+        HttpTrigger: http://localhost:7071/api/HttpTrigger
 ```
 
 Copy the URL of your function from the output and paste it into your browser's address bar. Append the query string `?name=<yourname>` to this URL and execute the request.
 
-    http://localhost:7071/api/HttpTriggerPython?name=<yourname>
+    http://localhost:7071/api/HttpTrigger?name=<yourname>
 
 The following screenshot shows the response from the function, when it is triggered from the browser:
 
@@ -158,7 +158,7 @@ Syncing triggers...
 
 Enter the same URL in the address of your web browser. Again, replace the `<app_name>` placeholder with the name of your function app, and append the query string `&name=<yourname>` to the URL and execute the request. 
 
-    http://<app_name>.azurewebsites.net/api/HttpTriggerPython?name=<yourname>
+    http://<app_name>.azurewebsites.net/api/HttpTrigger?name=<yourname>
 
 ## Next steps
 

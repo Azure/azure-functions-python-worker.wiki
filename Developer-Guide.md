@@ -231,7 +231,7 @@ ID of the current function invocation.
 
 Currently, Azure Functions only supports Python 3.6.x (official CPython distribution).
 
-When developing locally using the Azure Functions Core Tools or Visual Studio Code, add the names and versions of the required packages to the `requirements.txt` file and install them using `pip.
+When developing locally using the Azure Functions Core Tools or Visual Studio Code, add the names and versions of the required packages to the `requirements.txt` file and install them using `pip`.
 
 For example, the following requirements file and pip command can be used to install the `requests` package from PyPI.
 
@@ -244,7 +244,6 @@ pip install -r requirements.txt
 ```
 
 When you're ready for publishing, make sure that all your dependencies are listed in the `requirements.txt` file, located at the root of your project directory. 
-```
 
 To successfully execute your Azure Functions, `requirements.txt` should contain a minimum of the following packages:
 

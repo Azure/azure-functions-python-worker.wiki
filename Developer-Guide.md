@@ -243,9 +243,7 @@ requests==2.19.1
 pip install -r requirements.txt
 ```
 
-When you're ready for publishing, make sure that all your dependencies are listed in the `requirements.txt` file, located at the root of your project directory. 
-
-To successfully execute your Azure Functions, `requirements.txt` should contain a minimum of the following packages:
+When you're ready for publishing, make sure that all your dependencies are listed in the `requirements.txt` file, located at the root of your project directory. To successfully execute your Azure Functions, the requirements file should contain a minimum of the following packages:
 
 ```txt
 azure-functions

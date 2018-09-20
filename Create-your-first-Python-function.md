@@ -6,7 +6,7 @@ To build and test locally, you will need:
 
 + Install [Python 3.6](https://www.python.org/downloads/)
 
-+ Install [Azure Core Tools](functions-run-local.md#v2) version 2.0.1.39 or later
++ Install [Azure Core Tools](functions-run-local.md#v2) version 2.0.1.38 or later
 
 ## Create and activate a virtual environment
 
@@ -119,12 +119,12 @@ Application started. Press Ctrl+C to shut down.
 
 Http Functions:
 
-        HttpTrigger: http://localhost:7071/api/HttpTrigger
+        HttpTrigger: http://localhost:7071/api/HttpTriggerPython
 ```
 
 Copy the URL of your function from the output and paste it into your browser's address bar. Append the query string `?name=<yourname>` to this URL and execute the request.
 
-    http://localhost:7071/api/HttpTrigger?name=<yourname>
+    http://localhost:7071/api/HttpTriggerPython?name=<yourname>
 
 The following screenshot shows the response from the function, when it is triggered from the browser:
 
@@ -156,20 +156,10 @@ Syncing triggers...
 
 ## <a name="test"></a>Test the function
 
-Use cURL to test the deployed function on a Mac or Linux computer or using Bash on Windows. Execute the following cURL command, replacing the `<app_name>` placeholder with the name of your function app. Append the query string `&name=<yourname>` to the URL.
+Enter the same URL in the address of your web browser. Again, replace the `<app_name>` placeholder with the name of your function app, and append the query string `&name=<yourname>` to the URL and execute the request. 
 
-```bash
-curl http://<app_name>.azurewebsites.net/api/HttpTriggerPython?name=<yourname>
-```  
-
-![Function response shown in a browser.](./media/functions-test-function-code/functions-azure-cli-function-test-curl.png)  
-
-If you don't have cURL available in your command line, enter the same URL in the address of your web browser. Again, replace the `<app_name>` placeholder with the name of your function app, and append the query string `&name=<yourname>` to the URL and execute the request. 
-
-    http://<app_name>.azurewebsites.net/api/HttpTrigger?name=<yourname>
+    http://<app_name>.azurewebsites.net/api/HttpTriggerPython?name=<yourname>
    
-![Function response shown in a browser.](./media/functions-test-function-code/functions-azure-cli-function-test-browser.png)  
-
 
 ## Next steps
 

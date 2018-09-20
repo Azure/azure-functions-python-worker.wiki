@@ -2,7 +2,7 @@ The following steps are supported on a Mac, Windows, or Linux computer.
 
 ## Prerequisites
 
-To build and test locally, you will need:
+To build and test locally, you will need to:
 
 + Install [Python 3.6](https://www.python.org/downloads/)
 

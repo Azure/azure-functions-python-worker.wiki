@@ -6,7 +6,7 @@ An Azure Function should be a stateless method in your Python script that proces
 
 You can change the default  configuration by specifying the `scriptFile` and `entryPoint` properties in the `function.json` file. For example, the _function.json_ below tells the runtime to use the _customentry()_ method in the _main.py_ file, as the entry point for your Azure Function.
 
-```json
+```
 {
   "scriptFile": "main.py",
   "entryPoint": "customentry",

@@ -160,9 +160,3 @@ Enter the same URL in the address of your web browser. Again, replace the `<app_
 
     http://<app_name>.azurewebsites.net/api/HttpTriggerPython?name=<yourname>
    
-
-## Next steps
-
-Learn more about developing Azure Functions using Python.
-
-> [Azure Functions Python developer guide](functions-reference-python.md)

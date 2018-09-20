@@ -1,8 +1,3 @@
-# Create your first Python function in Azure (preview)
-
-> [!NOTE]
-> Python for Azure Functions is currently in preview. To receive important updates, subscribe to the [Azure App Service announcements](https://github.com/Azure/app-service-announcements/issues) repository on GitHub.  
-
 The following steps are supported on a Mac, Windows, or Linux computer.
 
 ## Prerequisites

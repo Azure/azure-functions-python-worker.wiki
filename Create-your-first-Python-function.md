@@ -132,6 +132,10 @@ The following screenshot shows the response from the function, when it is trigge
 
 You are now ready to publish your local functions project to the Function App in Azure.
 
+## Create a serverless linux app on Azure 
+
+[https://aka.ms/functions-consumptionlinux-preview](https://aka.ms/functions-consumptionlinux-preview)
+
 ## Deploy the function app project to Azure
 
 Using the Azure Functions Core Tools, run the following command. Replace `<app_name>` with the name of your app.

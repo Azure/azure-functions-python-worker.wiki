@@ -136,7 +136,7 @@ You are now ready to publish your local functions project to the Function App in
 
 [https://aka.ms/functions-consumptionlinux-preview](https://aka.ms/functions-consumptionlinux-preview)
 
-## Publish the function app
+## Publish your functions
 
 Using the Azure Functions Core Tools, run the following command. Replace `<app_name>` with the name of your app.
 

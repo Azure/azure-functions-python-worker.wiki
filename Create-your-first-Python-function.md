@@ -6,7 +6,7 @@ To build and test locally, you will need to:
 
 + Install [Python 3.6](https://www.python.org/downloads/)
 
-+ Install [Azure Core Tools](functions-run-local.md#v2) version 2.0.1.38 or later
++ Install [Azure Core Tools](functions-run-local.md#v2) version 2.0.3 or later or later
 
 ## Create and activate a virtual environment
 

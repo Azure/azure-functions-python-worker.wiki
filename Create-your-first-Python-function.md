@@ -168,5 +168,6 @@ Enter the same URL in the address of your web browser. Again, replace the `<app_
 
 Learn more about developing Azure Functions using Python.
 
-- [Azure Functions Python developer guide](https://github.com/Azure/azure-functions-python-worker/wiki/Developer-Guide)
+- [Developer guide](https://github.com/Azure/azure-functions-python-worker/wiki/Developer-Guide)
+- [Binding API reference](https://pythondeveloperguide.azurewebsites.net/api.html#azure-functions-reference)
    

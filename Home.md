@@ -1,6 +1,6 @@
 Welcome to the azure-functions-python-worker wiki!
 
-Getting Started Topics
+Developer Topics
 ==================
 
 * [Create your first Python function (CLI)](https://github.com/Azure/azure-functions-python-worker/wiki/Create-your-first-Python-function)

@@ -1,8 +1,8 @@
 ## Prerequisites
 
-In order to build, test, debug and publish using Visual Studio Code, please install the following: 
+In order to develop and publish using Visual Studio Code, please install the following: 
 
-1. [Azure Functions Extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions) version 0.11.0 or later
++ [Azure Functions Extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions) version 0.11.0 or later
    
    Enable the following user setting: 
    
@@ -10,8 +10,9 @@ In order to build, test, debug and publish using Visual Studio Code, please inst
    "azureFunctions.enablePython": true  
    ```
 
-2. [Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python) version 2018.8.0 or later
++ [Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python) version 2018.8.0 or later
 
++ Install [Azure Functions Core Tools](functions-run-local.md#v2) version 2.0.3 or later
 
 ## Get Started
 

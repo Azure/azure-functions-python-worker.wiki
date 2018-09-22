@@ -20,6 +20,6 @@ Follow [VS Code instructions here](https://docs.microsoft.com/azure/azure-functi
 
 ## Give Feedback
 
-VS Code developer experience for Python Functions is currently in preview. Please feel to [file issues or leave comments](https://github.com/Microsoft/vscode-azurefunctions/issues/new) on any of the features and design patterns. We look forward to your feedback. 
+VS Code developer experience for Python Functions is currently in preview. Please feel free to [file issues or leave comments](https://github.com/Microsoft/vscode-azurefunctions/issues/new) on any of the features and design patterns. We look forward to your feedback. 
 
 	

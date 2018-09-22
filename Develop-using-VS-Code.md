@@ -12,7 +12,7 @@ In order to develop and publish using Visual Studio Code, please install the fol
 
 + [Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python) version 2018.8.0 or later
 
-+ Install [Azure Functions Core Tools](functions-run-local.md#v2) version 2.0.3 or later
++ [Azure Functions Core Tools](functions-run-local.md#v2) version 2.0.3 or later
 
 ## Get Started
 

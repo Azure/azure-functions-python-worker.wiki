@@ -265,11 +265,9 @@ Replace `<app name>` with the name of your function app in Azure. This command b
 
 ## Deploy to Azure using Travis CI 
 
-To deploy a Python Function App to Azure, you can use a [Travis CI custom script](https://docs.travis-ci.com/user/deployment/script/) with your GitHub repo. 
+To deploy a Python Function App to Azure, you can use a [Travis CI custom script](https://docs.travis-ci.com/user/deployment/script/) with your GitHub repo. Below is an example `.travis.yaml` for publishing to a linux function app in Azure.
 
-Here is an example `.travis.yaml` for publishing to a linux function app in Azure.
-
-```
+```yml
 sudo: required
 
 language: node_js

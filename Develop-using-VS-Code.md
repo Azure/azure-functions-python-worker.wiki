@@ -19,7 +19,7 @@ In order to develop and publish using Visual Studio Code, please install the fol
 Follow [VS Code instructions here](https://docs.microsoft.com/azure/azure-functions/functions-create-first-function-vs-code) to create a new project from the Azure Functions extension, add functions, run locally, debug and publish to Azure. 
 
 #### Note: 
-For publishing to Azure, please [sign up for the linux functions private preview](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-on-Linux-Preview).
+For publishing to Azure, please sign up for the linux functions private preview [here](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-on-Linux-Preview).
 
 ## Give Feedback
 

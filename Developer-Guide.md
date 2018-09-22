@@ -261,3 +261,36 @@ func azure functionapp <app name> --build-native-deps
 ```
 
 Replace `<app name>` with the name of your function app in Azure. This command builds the required binaries locally before publishing to Azure.
+
+
+## Deploy to Azure using Travis CI 
+
+To deploy a Python Function App to Azure, you can use a [Travis CI custom script](https://docs.travis-ci.com/user/deployment/script/) with your GitHub repo. 
+
+Here is an example `.travis.yaml` for publishing to a linux function app in Azure.
+
+```
+sudo: required
+
+language: node_js
+
+node_js:
+  - "8"
+
+services:
+  - docker
+
+before_install:
+  - echo "deb [arch=amd64] https://packages.microsoft.com/repos/azure-cli/ wheezy main" | sudo tee /etc/apt/sources.list.d/azure-cli.list
+  - curl -L https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
+  - sudo apt-get install -y apt-transport-https
+  - sudo apt-get update && sudo apt-get install -y azure-cli
+  - npm i -g azure-functions-core-tools --unsafe-perm true
+
+
+script:
+  - az login --service-principal --username "$APP_ID" --password "$PASSWORD" --tenant "$TENANT_ID"
+  - az account get-access-token --query "accessToken" | func azure functionapp publish $APP_NAME --build-native-deps
+
+```
+

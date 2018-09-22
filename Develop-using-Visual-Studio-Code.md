@@ -15,5 +15,10 @@ In order to build, test, debug and publish using Visual Studio Code, please inst
 
 ## Get Started
 
-Follow [VS Code instructions here](https://docs.microsoft.com/azure/azure-functions/functions-create-first-function-vs-code) to create a new project from the Azure Functions extension, add functions, debug or run locally, and publish to Azure. 
+Follow [VS Code instructions here](https://docs.microsoft.com/azure/azure-functions/functions-create-first-function-vs-code) to create a new project from the Azure Functions extension, add functions, run locally, debug and publish to Azure. 
+
+## Give Feedback
+
+VS Code developer experience for Python Functions is currently in preview. Please feel to [file issues or leave comments](https://github.com/Microsoft/vscode-azurefunctions/issues/new) on any of the features and design patterns. We look forward to your feedback. 
+
 	

@@ -1,6 +1,10 @@
+The Azure Functions VS Code Extension provides an integrated experience within Visual Studio Code to create function apps, add functions to those apps, run and debug locally, as well as publish to Azure. You can do most things with simple commands or menus.
+
+In order to try the extension, follow the instructions below.
+
 ## Prerequisites
 
-In order to develop and publish using Visual Studio Code, please install the following: 
+Please install the following: 
 
 + [Azure Functions Extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions) version 0.11.0 or later
    

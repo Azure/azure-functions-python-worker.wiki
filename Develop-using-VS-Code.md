@@ -8,7 +8,7 @@ Please install the following:
 
 + [Azure Functions Extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions) version 0.11.0 or later
    
-   Enable the following user setting: 
+   Enable the following [user setting](https://code.visualstudio.com/docs/getstarted/settings): 
    
    ```VS Code preview
    "azureFunctions.enablePython": true  

@@ -16,7 +16,7 @@ Please install the following:
 
 + [Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python) version 2018.8.0 or later
 
-+ [Azure Functions Core Tools](functions-run-local.md#v2) version 2.0.3 or later
++ [Azure Functions Core Tools](https://docs.microsoft.com/en-us/azure/azure-functions/functions-run-local) version 2.0.3 or later
 
 ## Get Started
 

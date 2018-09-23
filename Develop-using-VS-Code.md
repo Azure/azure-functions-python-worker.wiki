@@ -20,7 +20,7 @@ Please install the following:
 
 ## Get Started
 
-Follow [VS Code instructions here](https://docs.microsoft.com/azure/azure-functions/functions-create-first-function-vs-code) to create a new project from the Azure Functions extension, add functions, run locally, debug and publish to Azure. 
+Follow [the instructions here](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#create-an-azure-functions-project) to start developing.
 
 #### Note: 
 For publishing to Azure, please sign up for the linux functions private preview [here](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-on-Linux-Preview).

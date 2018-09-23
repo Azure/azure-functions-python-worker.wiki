@@ -20,10 +20,9 @@ Please install the following:
 
 ## Get Started
 
-Follow [the instructions here](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#create-an-azure-functions-project) to start developing.
+Follow [the instructions here](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code#create-an-azure-functions-project) to start developing. (Note that the article uses `JavaScript` as an example but you can follow the same steps to develop using `Python`.)
 
-#### Note: 
-For publishing to Azure, please sign up for the linux functions private preview [here](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-on-Linux-Preview).
+For publishing to Azure, you will need to sign up for the linux functions private preview [here](https://github.com/Azure/Azure-Functions/wiki/Azure-Functions-on-Linux-Preview).
 
 ## Give Feedback
 

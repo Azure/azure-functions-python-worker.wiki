@@ -162,7 +162,7 @@ Syncing triggers...
 
 Enter the same URL in the address of your web browser. Again, replace the `<app_name>` placeholder with the name of your function app, and append the query string `&name=<yourname>` to the URL and execute the request. 
 
-    http://<app_name>.azurewebsites.net/api/HttpTrigger?name=<yourname>
+    http://<app_name>.azurewebsites.net/api/HttpTriggerPython?name=<yourname>
 
 ## Next steps
 

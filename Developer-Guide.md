@@ -74,7 +74,7 @@ The folder structure for a Python Functions project looks like the following:
 
 There's a shared [host.json](https://docs.microsoft.com/en-us/azure/azure-functions/functions-host-json) file that can be used to configure the function app. Each function has its own code file and binding configuration file (function.json). 
 
-Shared code should be kept in a separate folder.To reference modules in the SharedCode folder, you can use the following syntax:
+Shared code should be kept in a separate folder. To reference modules in the SharedCode folder, you can use the following syntax:
 
 ```
 from ..SharedCode import myFirstHelperFunction

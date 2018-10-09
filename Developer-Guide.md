@@ -182,7 +182,7 @@ Additional logging methods are available that let you write to the console at di
 | logging.**error(_message_)**   | Writes a message with level ERROR on the root logger.    |
 | logging.**warning(_message_)**    | Writes a message with level WARNING on the root logger.  |
 | logging.**info(_message_)**    | Writes a message with level INFO on the root logger.  |
-| logging.**debug(_message_)** | Writes a message with level CRITICAL on the root logger.  |
+| logging.**debug(_message_)** | Writes a message with level DEBUG on the root logger.  |
 
 ## Async
 

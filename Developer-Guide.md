@@ -51,6 +51,9 @@ def main(req: azure.functions.HttpRequest) -> str:
     user = req.params.get('user')
     return f'Hello, {user}!'
 ```  
+
+Use the Python annotations included in the [azure.functions.*](https://docs.microsoft.com/en-us/python/api/azure-functions/azure.functions?view=azure-python) package to bind input and outputs to your methods. 
+
 ## Folder structure
 
 The folder structure for a Python Functions project looks like the following:

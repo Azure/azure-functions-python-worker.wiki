@@ -193,6 +193,19 @@ Additional logging methods are available that let you write to the console at di
 | logging.**info(_message_)**    | Writes a message with level INFO on the root logger.  |
 | logging.**debug(_message_)** | Writes a message with level DEBUG on the root logger.  |
 
+## Importing shared code into a function module
+
+Python modules published alongside function modules must be imported using the relative import syntax:
+
+```python
+from . import helpers  # Use more dots to navigate up the folder structure.
+def main(req: func.HttpRequest):
+    helpers.process_http_request(req)
+```
+
+Alternatively, put shared code into a standalone package, publish it to a public or a private
+PyPI instance, and specify it as a regular dependency.
+
 ## Async
 
 Since only a single Python process can exist per function app, it is recommended to implement your Azure Function as an asynchronous coroutine using the `async def` statement.

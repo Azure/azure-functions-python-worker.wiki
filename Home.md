@@ -3,10 +3,9 @@ Welcome to the azure-functions-python-worker wiki!
 Developer Topics
 ==================
 
-* [Create your first Python function (CLI)](https://github.com/Azure/azure-functions-python-worker/wiki/Create-your-first-Python-function)
-* [[Developer Guide]]
+* [Create your first Python function (CLI)](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-python)
+* [Developer Guide][https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-python]
 * [Binding API Reference](https://pythondeveloperguide.azurewebsites.net/api.html#azure-functions-reference)
-* [[Develop using VS Code]]
 
 Contributor Topics
 ==================

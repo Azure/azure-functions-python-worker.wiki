@@ -14,7 +14,7 @@ def my_function(req: func.HttpRequest) -> func.HttpResponse:
     return func.HttpResponse(f"Hello {name}!")
 ```
 
-**`myapp/test.py`**:
+**`myapp/test_func.py`**:
 
 ```python
 import unittest
@@ -53,7 +53,7 @@ def my_function(msg: func.QueueMessage) -> str:
     return f'msg body: {msg.get_body().decode()}'
 ```
 
-**`queueapp/test.py`**:
+**`queueapp/test_func.py`**:
 
 ```python
 import unittest

@@ -24,19 +24,57 @@ import unittest
 import azure.functions as func
 from . import my_function
 
-def test_my_function():
-    # Construct a mock HTTP request.
-    req = func.HttpRequest(
-        method='GET', 
-        url='/my_function', 
-        params={'name': 'Test'})
+class TestFunction(unittest.TestCase):
+    def test_my_function(self):
+        # Construct a mock HTTP request.
+        req = func.HttpRequest(
+            method='GET',
+            body=None,
+            url='/my_function', 
+            params={'name': 'Test'})
 
-    # Call the function.
-    resp = my_function(req)
+        # Call the function.
+        resp = my_function(req)
 
-    # Check the output.
-    unittest.assertEqual(
-        resp.get_body(), 
-        'Hello, Test!',
-    )
+        # Check the output.
+        self.assertEqual(
+            resp.get_body(), 
+            'Hello, Test!',
+        )
+```
+
+Another example, with a queue trigger function:
+
+
+**`queueapp/__init__.py`**:
+
+```python
+import azure.functions as func
+
+def my_function(msg: func.QueueMessage) -> str:
+    return f'msg body: {msg.get_body().decode()}'
+```
+
+**`queueapp/test.py`**:
+
+```python
+import unittest
+
+import azure.functions as func
+from . import my_function
+
+class TestFunction(unittest.TestCase):
+    def test_my_function(self):
+        # Construct a mock Queue message.
+        req = func.QueueMessage(
+            body=b'test')
+
+        # Call the function.
+        resp = my_function(req)
+
+        # Check the output.
+        self.assertEqual(
+            resp, 
+            'msg body: test',
+        )
 ```

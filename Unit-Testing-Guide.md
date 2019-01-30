@@ -1,5 +1,3 @@
-# Unit Testing Guide
-
 For most bindings it is possible to create a mock input object by creating an instance of an appropriate class from the ``azure.functions`` package.
 
 For example, below is a mock test of an HttpTrigger function:

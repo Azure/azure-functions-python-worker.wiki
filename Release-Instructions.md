@@ -16,12 +16,13 @@ Please follow these steps in order to make a release:
    $ twine upload dist/*
    ```
 
-[Twine](https://github.com/pypa/twine) is a PyPI upload tool that can be
+   [Twine](https://github.com/pypa/twine) is a PyPI upload tool that can be
 installed with pip:
 
-```shell
-$ pip install twine
-```
+   ```shell
+   $ pip install twine
+   ```
+
 7. Update the Docker image to use the latest release. Example PR: https://github.com/Azure/azure-functions-docker/pull/77.
 
 8. Update the Core-Tools.

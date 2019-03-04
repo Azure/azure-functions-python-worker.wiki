@@ -26,7 +26,7 @@ installed with pip:
 7. Update the Docker image to use the latest release. Example PR: https://github.com/Azure/azure-functions-docker/pull/77.
 
 8. Update the Core-Tools.
-   * Use latest worker release: https://github.com/Azure/azure-functions-core-tools/pull/1066 
-   * Modify latest Docker image when released: https://github.com/Azure/azure-functions-core-tools/pull/1073
+ * Use latest worker release: https://github.com/Azure/azure-functions-core-tools/pull/1066 
+ * Modify latest Docker image when released: https://github.com/Azure/azure-functions-core-tools/pull/1073
 
  

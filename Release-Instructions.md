@@ -25,8 +25,9 @@ installed with pip:
 
 7. Update the Docker image to use the latest release. Example PR: https://github.com/Azure/azure-functions-docker/pull/77.
 
-8. Update the Core-Tools.
-   * Use latest worker release: https://github.com/Azure/azure-functions-core-tools/pull/1066 
+8. Update the Core-Tools. Example PR: https://github.com/Azure/azure-functions-core-tools/pull/1103
+   * Modify .csproj to use the latest Python nuget package.
+   * Modify the `PythonWorkerPackages` constant to reflect the latest version in pip.
    * Modify latest Docker image when released: https://github.com/Azure/azure-functions-core-tools/pull/1073
 
 9. If any of the [worker dependencies](https://github.com/Azure/azure-functions-python-worker/blob/0a90a3832f80af9c84494ed4905f847ba23438fe/setup.py#L221), [`worker.py`](https://github.com/Azure/azure-functions-python-worker/blob/dev/python/worker.py) [`worker.config.json`](https://github.com/Azure/azure-functions-python-worker/blob/dev/python/worker.config.json) change, then a NuGet release will need to be made from AzureDevOps to push the latest worker environments to MyGet. 

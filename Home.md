@@ -7,6 +7,7 @@ Developer Topics
 * [Developer Guide](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-python)
 * [Binding API Reference](https://pythondeveloperguide.azurewebsites.net/api.html#azure-functions-reference)
 * [[Unit Testing Guide]]
+* [[End-to-End-tests:-Publish-using-functions-core-tools]]
 
 Contributor Topics
 ==================

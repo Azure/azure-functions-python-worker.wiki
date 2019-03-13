@@ -30,6 +30,6 @@ installed with pip:
    * Modify the `PythonWorkerPackages` constant to reflect the latest version in pip.
    * Modify latest Docker image when released: https://github.com/Azure/azure-functions-core-tools/pull/1073
 
-9. If any of the [worker dependencies](https://github.com/Azure/azure-functions-python-worker/blob/0a90a3832f80af9c84494ed4905f847ba23438fe/setup.py#L221), [`worker.py`](https://github.com/Azure/azure-functions-python-worker/blob/dev/python/worker.py) [`worker.config.json`](https://github.com/Azure/azure-functions-python-worker/blob/dev/python/worker.config.json) change, then a NuGet release will need to be made from AzureDevOps to push the latest worker environments to MyGet. 
+9. NuGet release from AzureDevOps to push the latest Python worker run environments to MyGet. 
 
  

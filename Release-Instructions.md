@@ -23,7 +23,7 @@ installed with pip:
    $ pip install twine
    ```
 
-7. Update the Docker image to use the latest release. Example PR: https://github.com/Azure/azure-functions-docker/pull/77.
+7. Update the Docker image to use the latest releases for worker and library. Example PR: https://github.com/Azure/azure-functions-docker/pull/98.
 
 8. Update the Core-Tools. Example PR: https://github.com/Azure/azure-functions-core-tools/pull/1103
    * Modify .csproj to use the latest Python nuget package.

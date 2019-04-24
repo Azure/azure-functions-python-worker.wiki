@@ -29,7 +29,7 @@ installed with pip:
 
 9. Update the Core-Tools. Example PR: https://github.com/Azure/azure-functions-core-tools/pull/1103
    * Modify core tools to use latest Docker image when it has been updated: https://github.com/Azure/azure-functions-core-tools/pull/1073
-   * Modify .csproj to use the latest Python nuget package.
+   * Modify .csproj to use the latest Python worker run environments nuget package.
    * Modify the `PythonWorkerPackages` constant to reflect the latest version in pip.
 
 

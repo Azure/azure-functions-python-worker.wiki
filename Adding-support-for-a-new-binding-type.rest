@@ -168,3 +168,25 @@ example:
             r = self.webhost.request('POST', 'my_binding_test_function',
                                      ...)
             ...
+
+Supplying Bindings in a Separate Python Package
+===============================================
+
+If your binding implementation is supposed to be shipped in a separate Python package,
+(i.e. not as part of the worker), it is possible to tell the worker to automatically
+load and register your binding by adding an ``entry_points`` value to the ``setup()`` 
+call in ``setup.py``:
+
+.. code-block:: python
+ 
+    setup(
+        name='My Binding',
+        ...,
+        entry_points={
+            'azure.functions.bindings': ['<binding>=<module-name>:<ClassName>']
+        }
+    )
+
+Here, ``<binding>`` is a string that uniquely identifies the binding type, ``<module-name>`` 
+is the full name of the binding module (e.g. ``'my.azure.binding'``), and ``<ClassName>``
+is the name of the binding data converter class.

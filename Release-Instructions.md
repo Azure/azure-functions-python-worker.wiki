@@ -25,12 +25,13 @@ installed with pip:
 
 7. Update the Docker image to use the latest releases for worker and library. Example PR: https://github.com/Azure/azure-functions-docker/pull/98.
 
+8. Update `setup.py` to include latest host binaries when available for the current sprint (https://github.com/Azure/azure-functions-host/releases) and, if needed, update corresponding dotnet version in `azure-pipelines.yml`.
+
 8. NuGet release from Azure DevOps to push the latest Python worker run environments to MyGet. 
 
 9. Update the Core-Tools. Example PR: https://github.com/Azure/azure-functions-core-tools/pull/1223
    * Modify .csproj to use the latest Python worker run environments nuget package.
    * Modify the `PythonWorkerPackages` constant to reflect the latest version in pip.
-   * Modify core tools to use latest Docker image when it has been updated: https://github.com/Azure/azure-functions-core-tools/pull/1073
 
 
 

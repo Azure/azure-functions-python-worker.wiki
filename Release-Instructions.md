@@ -29,8 +29,8 @@ installed with pip:
 9. NuGet release from Azure DevOps to push the latest Python worker run environments to MyGet. 
 
 10. Update the Core-Tools. Example PR: https://github.com/Azure/azure-functions-core-tools/pull/1223
-   * Modify .csproj to use the latest Python worker run environments nuget package.
-   * Modify the `PythonWorkerPackages` constant to reflect the latest version in pip.
+       * Modify .csproj to use the latest Python worker run environments nuget package.
+       * Modify the `PythonWorkerPackages` constant to reflect the latest version in pip.
 
 
 

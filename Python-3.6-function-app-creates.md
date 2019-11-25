@@ -5,9 +5,11 @@ You can use Cloud Shell to run the commands below. Click on the icon at the top 
 
 **OR**
 
-Install the Azure CLI version 2.0.76 or a later version and run the commands from a cmd/terminal on your local machine. 
+Install the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest) version 2.0.76 or a later version and run the commands from a cmd/terminal on your local machine. 
 
 ## Function app and storage account names must be unique. 
+`resourceGroupName=myResourceGroup`
+
 `storageName=mystorageaccount$RANDOM`
 
 `functionAppName=myserverlessfunc$RANDOM`
@@ -15,20 +17,20 @@ Install the Azure CLI version 2.0.76 or a later version and run the commands fro
 `pythonVersion=3.6`
 
 ## Create a resource group. 
-`az group create --name myResourceGroup --location westeurope`
+`az group create --name $resourceGroupName --location westeurope`
 
 ## Create an Azure storage account in the resource group. 
-`az storage account create --name $storageName --location westeurope --resource-group myResourceGroup --sku Standard_LRS`
+`az storage account create --name $storageName --location westeurope --resource-group $resourceGroupName --sku Standard_LRS`
  
 ## Create a serverless function app in the resource group. 
-`az functionapp create --name $functionAppName --storage-account $storageName --consumption-plan-location westeurope --resource-group myResourceGroup --os-type Linux --runtime python --runtime-version $pythonVersion`
+`az functionapp create --name $functionAppName --storage-account $storageName --consumption-plan-location westeurope --resource-group $resourceGroupName --os-type Linux --runtime python --runtime-version $pythonVersion`
 
 # Creating Python 3.6 function app with VSCode 
 (Recommended only if you already have VSCode installed locally) 
 
 ## Pre-requisites: 
-* Visual Studio Code  
-* The Azure Functions extension. For general information, visit the vscode-azurefunctions GitHub repository. 
+* [Visual Studio Code](https://code.visualstudio.com/) 
+* The [Azure Functions extension](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azurefunctions). For general information, visit the [vscode-azurefunctions](https://github.com/Microsoft/vscode-azurefunctions) GitHub repository. 
 
 ## Sign into Azure 
 

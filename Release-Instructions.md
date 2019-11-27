@@ -1,7 +1,10 @@
 Release Instructions
 ====================
 
-Please follow these steps in order to make a release:
+### Flow
+[Python Worker](https://github.com/Azure/azure-functions-python-worker) -> [Function Host](https://github.com/Azure/azure-functions-host) -> [Functions Docker](https://github.com/Azure/azure-functions-docker) -> [Toolings](https://github.com/Azure/azure-functions-core-tools)
+
+### Please follow these steps in order to make a release
 
 1. Ensure that buildbots in the dev branch are green.
 2. Increase the version field in `setup.py`.
@@ -27,6 +30,11 @@ installed with pip:
 8. NuGet release from Azure DevOps to push the latest Python worker to MyGet.
     - Go to Azure DevOps -> Release -> Latest Master Build -> Deploy (Push to MyGet)
 
-9. Update the Core-Tools. Example PR: https://github.com/Azure/azure-functions-core-tools/pull/1640
+9. Update the Function Host.
+    - Example PR: https://github.com/Azure/azure-functions-host/pull/5192/files
 
-10. Update the Function Host. Example PR: https://github.com/Azure/azure-functions-host/pull/5192
+10. Update the Docker Image.
+    - Example PR: https://github.com/Azure/azure-functions-docker/pull/153/files
+
+11. Update the Core-Tools.
+    - Example PR: https://github.com/Azure/azure-functions-core-tools/pull/1640/files

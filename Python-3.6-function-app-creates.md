@@ -9,7 +9,7 @@ Install the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure
 
 ## Function app and storage account names must be unique. 
 
-(using Bash cloud shell)
+(using Bash Cloud Shell)
 
 `resourceGroupName=myResourceGroup`
 

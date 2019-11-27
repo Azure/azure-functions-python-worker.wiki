@@ -1,7 +1,7 @@
 # Creating Python 3.6 function app with Az CLI (Recommended) 
 
 ## Pre-requisites: 
-You can use Cloud Shell to run the commands below. Click on the icon at the top right of portal to open Cloud Shell.
+You can use Cloud Shell to run the commands below. Click on the icon at the top right of portal to open Cloud Shell. (or goto shell.azure.com)
 
 **OR**
 

@@ -8,6 +8,7 @@ You can use Cloud Shell to run the commands below. Click on the icon at the top 
 Install the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest) version 2.0.76 or a later version and run the commands from a cmd/terminal on your local machine. 
 
 ## Function app and storage account names must be unique. 
+(using Bash cloud shell)
 `resourceGroupName=myResourceGroup`
 
 `storageName=mystorageaccount$RANDOM`

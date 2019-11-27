@@ -25,8 +25,7 @@ Install the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure
 ## Create a serverless function app in the resource group. 
 `az functionapp create --name $functionAppName --storage-account $storageName --consumption-plan-location westeurope --resource-group $resourceGroupName --os-type Linux --runtime python --runtime-version $pythonVersion`
 
-# Creating Python 3.6 function app with VSCode 
-(Recommended only if you already have VSCode installed locally) 
+# Creating Python 3.6 function app with VSCode (Recommended if you already have VSCode installed locally) 
 
 ## Pre-requisites: 
 * [Visual Studio Code](https://code.visualstudio.com/) 

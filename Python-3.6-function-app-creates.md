@@ -7,26 +7,16 @@ You can use Cloud Shell to run the commands below. Click on the icon at the top 
 
 Install the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest) version 2.0.76 or a later version and run the commands from a cmd/terminal on your local machine. 
 
-## Function app and storage account names must be unique. 
-
-(using Bash Cloud Shell)
-
-`resourceGroupName=myResourceGroup`
-
-`storageName=mystorageaccount$RANDOM`
-
-`functionAppName=myserverlessfunc$RANDOM`
-
-`pythonVersion=3.6`
+Note: Function app and storage account names must be unique. 
 
 ## Create a resource group. 
-`az group create --name $resourceGroupName --location westeurope`
+`az group create --name <resource_group_name> --location westeurope`
 
 ## Create an Azure storage account in the resource group. 
-`az storage account create --name $storageName --location westeurope --resource-group $resourceGroupName --sku Standard_LRS`
+`az storage account create --name <storage_name> --location westeurope --resource-group <resource_group_name> --sku Standard_LRS`
  
 ## Create a serverless function app in the resource group. 
-`az functionapp create --name $functionAppName --storage-account $storageName --consumption-plan-location westeurope --resource-group $resourceGroupName --os-type Linux --runtime python --runtime-version $pythonVersion`
+`az functionapp create --name <function_app_name> --storage-account <storage_name> --consumption-plan-location westeurope --resource-group <resource_group_name> --os-type Linux --runtime python --runtime-version 3.6`
 
 # Creating Python 3.6 function app with VSCode (Recommended if you already have VSCode installed locally) 
 

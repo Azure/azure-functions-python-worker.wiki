@@ -21,10 +21,11 @@ Release Instructions
    ```
 
    [Twine](https://github.com/pypa/twine) is a PyPI upload tool that can be
-installed with pip:
-
+installed with pip
+   
+   [Wheel](https://github.com/pypa/wheel) is used for generating bdist_wheel on packaging
    ```shell
-   $ pip install twine
+   $ pip install twine wheel
    ```
 
 8. NuGet release from Azure DevOps to push the latest Python worker to MyGet.

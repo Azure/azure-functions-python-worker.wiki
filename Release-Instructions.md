@@ -39,3 +39,10 @@ installed with pip
 
 11. Update the Core-Tools.
     - Example PR: https://github.com/Azure/azure-functions-core-tools/pull/1640/files
+
+### Checks before release
+- [ ] Update the version field in setup.py
+- [ ] Update the packages field in setup.py if you're including a new module
+- [ ] Inspect the build pipeline artifact and make sure everything you want is in there
+- [ ] Tag the master branch
+- [ ] Make a release note on GitHub

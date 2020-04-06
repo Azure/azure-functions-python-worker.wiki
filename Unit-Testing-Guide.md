@@ -82,3 +82,49 @@ class TestFunction(unittest.TestCase):
             'msg body: test',
         )
 ```
+
+### Knows issues hit during the above steps
+1. `error : Metadata generation failed` while doing `python setup.py webhost` (on Mac OS) - [azure-functions-host/5229](https://github.com/Azure/azure-functions-host/issues/5229), [azure-functions-host/4055](https://github.com/Azure/azure-functions-host/issues/4055)
+
+Please try changing the Version of ExtensionsMetadataGenerator to 1.1.2 ([ref](https://github.com/Azure/azure-functions-host/issues/4055#issuecomment-538631034)) and try the build again. You can directly go inside `[azure-functions-python-worker]/build/extensions` folder and change the `extensions.csproj` file.
+```csharp
+<PackageReference
+    Include="Microsoft.Azure.WebJobs.Script.ExtensionsMetadataGenerator"
+    Version="1.1.2"
+/>
+```
+and then run the following command 
+```
+dotnet build -o bin
+```
+
+1. (a). If you hit the following error even after changing the `ExtensionsMetadataGenerator` version:
+```
+/Users/varadmeru/.nuget/packages/microsoft.azure.webjobs.script.extensionsmetadatagenerator/1.1.2/build/Microsoft.Azure.WebJobs.Script.ExtensionsMetadataGenerator.targets(33,5): error : Metadata generation failed. Exit code: '150' Error: 'It was not possible to find any compatible framework versionThe framework 'Microsoft.NETCore.App', version '2.0.0' was not found.
+- The following frameworks were found:      3.1.1 at [/usr/local/share/dotnet/shared/Microsoft.NETCore.App]You can resolve the problem by installing the specified framework and/or SDK.The specified framework can be found at:  
+- https://aka.ms/dotnet-core-applaunch?framework=Microsoft.NETCore.App&framework_version=2.0.0&arch=x64&rid=osx.10.15-x64' [/Users/varadmeru/work/microsoft/azfunctions/pyworker/build/extensions/extensions.csproj]
+```
+Please install older dotnet version using the [dotnet-install scripts (.NET Core CLI)](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-install-script) and try the above step again.
+
+```
+➜ ./dotnet-install.sh                              # Installs 3.1 (Current latest)
+➜ ./dotnet-install.sh -version 2.1.2 --verbose     # Installs 2.1
+➜ ./dotnet —list-sdks                              # list all the installations along with the path to the SDK.
+2.1.2 [/path/.dotnet/sdk]
+3.1.201 [/path/.dotnet/sdk]
+```
+
+2. If you hit `module named 'azure'` error when running the tests (eg: `pytest ./tests/unittests/test_code_quality.py`)
+
+An example stacktrace:
+```
+../../venv/lib/python3.7/site-packages/_pytest/python.py:513: in _importtestmodule
+    mod = self.fspath.pyimport(ensuresyspath=importmode)
+../../venv/lib/python3.7/site-packages/py/_path/local.py:701: in pyimport
+    __import__(modname)
+test_types.py:3: in <module>
+    from azure import functions as azf
+E   ModuleNotFoundError: No module named 'azure'
+```
+
+Then please clone the [AzFunctions Python Library](https://github.com/Azure/azure-functions-python-library) and from the python binary of the virtual environment (created at step 1), install the functions library - `venv/bin/python -m pip install -e <path to functions lib>/azure-functions-python-library/`

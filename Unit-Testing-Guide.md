@@ -83,7 +83,9 @@ class TestFunction(unittest.TestCase):
         )
 ```
 
-### Knows issues hit during the above steps
+
+#### Troubleshooting
+
 1. `error : Metadata generation failed` while doing `python setup.py webhost` (on Mac OS) - [azure-functions-host/5229](https://github.com/Azure/azure-functions-host/issues/5229), [azure-functions-host/4055](https://github.com/Azure/azure-functions-host/issues/4055)
 
 Please try changing the Version of ExtensionsMetadataGenerator to 1.1.2 ([ref](https://github.com/Azure/azure-functions-host/issues/4055#issuecomment-538631034)) and try the build again. You can directly go inside `[azure-functions-python-worker]/build/extensions` folder and change the `extensions.csproj` file.
@@ -128,3 +130,14 @@ E   ModuleNotFoundError: No module named 'azure'
 ```
 
 Then please clone the [AzFunctions Python Library](https://github.com/Azure/azure-functions-python-library) and from the python binary of the virtual environment (created at step 1), install the functions library - `venv/bin/python -m pip install -e <path to functions lib>/azure-functions-python-library/`
+
+3. Could not start the webworker:
+```
+test setup failed
+Traceback (most recent call last):
+  File "/Users/varadmeru/work/microsoft/azfunctions/pyworker/azure_functions_worker/testutils.py", line 190, in setUpClass
+    stdout=cls.host_stdout)
+  File "/Users/varadmeru/work/microsoft/azfunctions/pyworker/azure_functions_worker/testutils.py", line 693, in start_webhost
+    raise RuntimeError('could not start the webworker')
+RuntimeError: could not start the webworker
+```

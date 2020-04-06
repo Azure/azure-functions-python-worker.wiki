@@ -84,7 +84,7 @@ class TestFunction(unittest.TestCase):
 ```
 
 
-#### Troubleshooting
+### Troubleshooting
 
 1. `error : Metadata generation failed` while doing `python setup.py webhost` (on Mac OS) - [azure-functions-host/5229](https://github.com/Azure/azure-functions-host/issues/5229), [azure-functions-host/4055](https://github.com/Azure/azure-functions-host/issues/4055)
 

@@ -14,7 +14,7 @@
 ### Link Python Worker to Python Virtual Environment
 In **azure-functions-python-worker/python/test/worker.config.json**, change **defaultExecutablePath** to your virtual environment interpreter (e.g. C:/Users/uname/azure-functions-python-worker/.env/Scripts/python.exe)
 
-### Setup Azure Functions Host
+### Setup Azure Functions Host for debugging
 1. In your Azure Functions Host folder, open the **WebJobs.Script.sln** with Visual Studio.
 2. Set **WebJobs.Script.WebHost** as the start up project.
 3. In **WebJobs.Script.WebHost -> Properties -> launchSettings.json**, change the environment variables into following
@@ -37,7 +37,7 @@ In **azure-functions-python-worker/python/test/worker.config.json**, change **de
 
 You're now able to debug the function host using your local Python worker
 
-### Add breakpoints in your Python Worker
+### Setup Azure Functions Python Worker for debugging
 1. Use **VSCode** to open your azure-functions-python-worker
 2. Add a **.vscode** folder in the project root
 3. Add a **.vscode/launch.json** file with the following content
@@ -66,4 +66,4 @@ You're now able to debug the function host using your local Python worker
 }
 ```
 
-First, in Visual Studio (WebJobs.Script.sln), start debugging the project **WebJobs.Script.WebHost**. Then in VSCode (azure-functions-python-worker), set breakpoint and hit **F5** to start remote debugging.
+First, in Visual Studio (WebJobs.Script.sln), start debugging the project **WebJobs.Script.WebHost**. Then in VSCode (azure-functions-python-worker), set breakpoints and hit **F5** to start remote debugging.

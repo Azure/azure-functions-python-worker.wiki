@@ -116,6 +116,25 @@ Please install older dotnet version using the [dotnet-install scripts (.NET Core
 3.1.201 [/path/.dotnet/sdk]
 ```
 
+When tried with the new SDK and updated ExtensionsMetadataGenerator's version to 1.1.2, the following command should work.
+```
+➜ venv/bin/python setup.py webhost
+running webhost
+Downloading Azure Functions Web Host...
+Extracting Azure Functions Web Host binaries...
+Microsoft (R) Build Engine version 16.5.0+d4cbfca49 for .NET Core
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+  Restore completed in 2.42 sec for /Users/hack/azfunctions/pyworker/build/extensions/extensions.csproj.
+  extensions -> /Users/hack/azfunctions/pyworker/build/extensions/bin/extensions.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:10.83
+```
+
 2. If you hit `module named 'azure'` error when running the tests (eg: `pytest ./tests/unittests/test_code_quality.py`)
 
 An example stacktrace:

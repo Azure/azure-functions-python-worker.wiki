@@ -13,6 +13,7 @@ Contributor Topics
 ==================
 
 * [[Contributor guide]]
+* [[Debug Python Worker with Azure Functions Host]]
 * [[Adding support for a new binding type]]
 * [[Worker architecture]]
 * [[Release Instructions]]

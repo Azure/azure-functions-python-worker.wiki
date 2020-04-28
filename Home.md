@@ -9,6 +9,10 @@ Developer Topics
 * [[Unit Testing Guide]]
 * [[End-to-End-tests:-Publish-using-functions-core-tools]]
 
+Troubleshooting Guides
+======================
+* [Module Not Found Issues](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues)
+
 Contributor Topics
 ==================
 

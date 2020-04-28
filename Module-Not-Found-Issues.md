@@ -8,13 +8,13 @@ There's a common issue when a new Python package is defined in requirements.txt,
 
 ## Diagnosis
 ### Package cannot be found
-Go to `.python_packages/lib/python3.6/site-packages/<package_name>` or `.python_packages/lib/site-packages/<package_name>`. If the file path does not exist, your issue falls into this category. Using third-party or outdated tools may be the cause of this issue. Please refer to **Enable remote build** or **Build native dependency** for mitigation.
+Go to `.python_packages/lib/python3.6/site-packages/<package_name>` or `.python_packages/lib/site-packages/<package_name>`. If the file path does not exist, your issue falls into this category. Using third-party or outdated tools may be the cause of this issue. Please refer to [Enable remote build](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues#enable-remote-build) or [Build native dependency](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues#build-native-dependency) for mitigation.
 
 ### Package is not resolved with Linux WHEEL
-Go to `.python_packages/lib/python3.6/site-packages/<package_name>-<version>-dist-info` or `.python_packages/lib/site-packages/<package_name>-<version>-dist-info`. Use your favorite text editor to open the **WHEEL** file and check the **Tag:** section. If the value of the tag does not contains **linux** in it, your issue falls into this category. Since Python functions only runs on Linux (v2 on Debian Stretch, v3 on Debian Buster) in Azure, we expect the artifact contains Linux binaries. Using `--build local` flag in Core Tools or outdated tools may be the cause of this issue. Please refer to **Enable remote build** or **Build native dependency** for mitigation.
+Go to `.python_packages/lib/python3.6/site-packages/<package_name>-<version>-dist-info` or `.python_packages/lib/site-packages/<package_name>-<version>-dist-info`. Use your favorite text editor to open the **WHEEL** file and check the **Tag:** section. If the value of the tag does not contains **linux** in it, your issue falls into this category. Since Python functions only runs on Linux (v2 on Debian Stretch, v3 on Debian Buster) in Azure, we expect the artifact contains Linux binaries. Using `--build local` flag in Core Tools or outdated tools may be the cause of this issue. Please refer to [Enable remote build](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues#enable-remote-build) or [Build native dependency](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues#build-native-dependency) for mitigation.
 
 ### Package is incompatible with the Python interpreter version
-Go to `.python_packages/lib/python3.6/site-packages/<package_name>-<version>-dist-info` or `.python_packages/lib/site-packages/<package_name>-<version>-dist-info`. Use your favorite text editor to open the **METADATA** file and check the **Classifier:** section. If the section does not contains **Python :: 3**, **Python :: 3.6**, **Python :: 3.7** or **Python :: 3.8**, that means the package version is too old, or most likely, the package is already out of maintenance. Please refer to **Update package to the latest version** for mitigation.
+Go to `.python_packages/lib/python3.6/site-packages/<package_name>-<version>-dist-info` or `.python_packages/lib/site-packages/<package_name>-<version>-dist-info`. Use your favorite text editor to open the **METADATA** file and check the **Classifier:** section. If the section does not contains **Python :: 3**, **Python :: 3.6**, **Python :: 3.7** or **Python :: 3.8**, that means the package version is too old, or most likely, the package is already out of maintenance. Please refer to [Update package to the latest version](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues#update-package-to-the-latest-version) for mitigation.
 
 ### Package is incompatible with each others
 If you ensure that the broken package is resolved correctly with Linux WHEELs in it. Look up the documentation in https://pypi.org/project/package_name/package_version. In some packages, there are statements for incompatible modules. For example in [azure==4.0.0](https://pypi.org/project/azure/4.0.0/), there's a statement as follow:
@@ -23,10 +23,10 @@ This package is not compatible with azure-storage.
 If you installed azure-storage, or if you installed azure 1.x/2.x and didn’t uninstall azure-storage,
 you must uninstall azure-storage first
 ```
-Please refer to **Replace package with equivalents** for mitigation.
+Please refer to [Replace package with equivalents](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues#replace-package-with-equivalents) for mitigation.
 
 ### Package only supports Windows/MacOS platform
-Some packages only runs on Windows operating system (e.g. pywin32 only runs on Windows). The Module Not Found error may not surface when you are using Windows/MacOS for local development. However, the package will fail to import on Azure Functions because we are using Linux (v2 on Debian Stretch, v3 on Debian Buster) at runtime. This most likely occurs when you use `pip freeze` to export your virtual environment into requirements.txt from your Windows/MacOS machine. Please refer to **Replace package with equivalents** or **Handcraft requirements.txt** for mitigation.
+Some packages only runs on Windows operating system (e.g. pywin32 only runs on Windows). The Module Not Found error may not surface when you are using Windows/MacOS for local development. However, the package will fail to import on Azure Functions because we are using Linux (v2 on Debian Stretch, v3 on Debian Buster) at runtime. This most likely occurs when you use `pip freeze` to export your virtual environment into requirements.txt from your Windows/MacOS machine. Please refer to [Replace package with equivalents](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues#replace-package-with-equivalents) or [Handcraft requirements.txt](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues#handcraft-requirementstxt) for mitigation.
 
 ## Mitigations
 ### Enable remote build:
@@ -34,7 +34,7 @@ If you are using **VSCode**, ensure the [latest version](https://marketplace.vis
 
 If you are using **Azure Functions Core Tools**, please ensure the [latest version](https://github.com/Azure/azure-functions-core-tools/releases) is installed. Go to your local function project folder, and use `func azure functionapp publish <function_app_name>` for deployment.
 
-### Enable native dependency build (requires docker):
+### Enable native dependency build:
 Ensure the latest version of **docker** and [Azure Functions Core Tools](https://github.com/Azure/azure-functions-core-tools/releases) is installed. Go to your local function project folder, and use `func azure functionapp publish <function_app_name> --build-native-deps` for deployment.
 
 ### Update package to the latest version

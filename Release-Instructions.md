@@ -2,7 +2,7 @@ Release Instructions
 ====================
 
 ### Flow
-[Python Library](https://github.com/Azure/azure-functions-python-library) -> [Python Worker](https://github.com/Azure/azure-functions-python-worker) -> [Function Host](https://github.com/Azure/azure-functions-host) -> [Functions Docker](https://github.com/Azure/azure-functions-docker) -> [Toolings](https://github.com/Azure/azure-functions-core-tools)
+[Python Library](https://github.com/Azure/azure-functions-python-library/wiki/Release-Instructions) -> [Python Worker](https://github.com/Azure/azure-functions-python-worker) -> [Function Host](https://github.com/Azure/azure-functions-host) -> [Functions Docker](https://github.com/Azure/azure-functions-docker) -> [Toolings](https://github.com/Azure/azure-functions-core-tools)
 
 ### Please follow these steps in order to make a release
 

@@ -34,7 +34,7 @@ installed with pip
 9. Update the Function Host.
     - Example PR: https://github.com/Azure/azure-functions-host/pull/5192/files
 
-10. Update the Docker Image.
+[Deprecated] 10. Update the Docker Image.
     - Example PR: https://github.com/Azure/azure-functions-docker/pull/153/files
 
 11. Update the Core-Tools.

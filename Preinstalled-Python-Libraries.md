@@ -1,5 +1,16 @@
 There are a few libraries which comes with the Python Function App runtime.
 
+### Tl;dr
+```
+azure-functions
+grpcio
+grpcio-tools
+six
+protobuf
+setuptools
+os, urllib, collections... (Python Standard Library modules)
+```
+
 ### Python Standard Library
 
 The Python Standard Library contain a list of built-in Python modules which will be shipped with each Python distribution. Most of these libraries help the Python developer to access the system functionality, like File I/O. On Windows platform, these libraries are shipped with the Python installer. On the Unix-like platform, they are provided by a list of collection. To view the full details of the list of these libraries, please visit the links below:

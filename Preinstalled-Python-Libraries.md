@@ -23,7 +23,7 @@ setuptools [40.6.2]
 
 Every Python Worker update includes a new version of [Azure Functions Python Library (azure.functions)](https://github.com/Azure/azure-functions-python-library). The runtime library version is fixed by Azure, and it cannot be controlled by requirements.txt (the azure-functions definition in requirements.txt is for linting and customer awareness only).
 
-The reason of making this decision is for the ease of continuous update in Azure Functions Python apps. The update of Python Library should not be customers aware since each update is backward compatible. A list of release of the library can be found in [azure-functions PyPi](https://pypi.org/project/azure-functions/#history). You can track the actual version of Python Functions Library in your runtime by
+The reason of making this decision is for the ease of continuous update in Azure Functions Python apps. The update of Python Library should not be customer aware since each update is backward compatible. A list of release of the library can be found in [azure-functions PyPi](https://pypi.org/project/azure-functions/#history). You can track the actual version of Python Functions Library in your runtime by
 ```python
 getattr(azure.functions, '__version__', '< 1.2.1')
 ```

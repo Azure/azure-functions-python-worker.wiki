@@ -5,9 +5,10 @@ Developer Topics
 
 * [Create your first Python function (CLI)](https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-python)
 * [Developer Guide](https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-python)
+* [Preinstalled Libraries](https://github.com/Azure/azure-functions-python-worker/wiki/Preinstalled-Python-Libraries)
 * [Binding API Reference](https://docs.microsoft.com/en-us/python/api/azure-functions/azure.functions?view=azure-python)
-* [[Unit Testing Guide]]
-* [[End-to-End-tests:-Publish-using-functions-core-tools]]
+* [Unit Testing Guide](https://github.com/Azure/azure-functions-python-worker/wiki/Unit-Testing-Guide)
+* [E2E Testing Guide](https://github.com/Azure/azure-functions-python-worker/wiki/End-to-End-tests:-Publish-using-functions-core-tools)
 
 Troubleshooting Guides
 ======================

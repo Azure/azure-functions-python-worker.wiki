@@ -10,7 +10,7 @@ The Python Standard Library contain a list of built-in Python modules which will
 ### Azure Functions Python Worker Dependencies
 
 Our Python Worker requires a certain number of libraries for it to fully operate. These libraries can be used by Azure Functions Python developers, but they are not a part of the Python standard. Be cautious when moving function app from Azure to other platforms if the project relies on any of them.
-- List of dependencies can be found in **install\_requires** section in the **[setup.py](https://github.com/Azure/azure-functions-python-worker/blob/dev/setup.py#L282)**. The current version of consists of the packages below:
+- List of dependencies can be found in **install\_requires** section in the **[setup.py](https://github.com/Azure/azure-functions-python-worker/blob/dev/setup.py#L282)**. The current version consists of the packages below:
 ```
 grpcio [1.26.0]
 grpcio-tools [1.26.0]

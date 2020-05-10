@@ -49,15 +49,14 @@ url in ``WEBHOST_URL`` in ``setup.py``.
 
 Alternatively, download/build manually and then specify the full path to
 ``Microsoft.Azure.WebJobs.Script.WebHost.dll`` either in the
-``PYAZURE_WEBHOST_PATH`` environment variable, or in the ``.testconfig``
-configuration file:
+``PYAZURE_WEBHOST_PATH`` environment variable, or in the ``.testconfig`` (no quotes on around dll path) configuration file:
 
 ```
 [webhost]
 dll = <path to Microsoft.Azure.WebJobs.Script.WebHost.dll>
 ```
 
-6. Create a test function app, obtain the ``AzureWebJobsStorage`` key, and various service connection strings and put them into ``.testconfig``:
+6. Create a test function app, obtain the ``AzureWebJobsStorage`` key, and various service connection strings and put them into ``.testconfig`` (no quotes on around ConnectionStrings):
 
 ```
 [azure]

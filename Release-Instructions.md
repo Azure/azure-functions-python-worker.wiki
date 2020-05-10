@@ -11,7 +11,7 @@ Release Instructions
 3. Update `setup.py` to include latest host binaries when available for the current sprint (https://github.com/Azure/azure-functions-host/releases) and, if needed, update corresponding dotnet version in `azure-pipelines.yml`.
 4. Push the version and host binary updates to the master branch.
 5. Verify that the buildbots are still green.
-6. Create a git tag on the master branch with the GitHub release note and correspond it to the new version.
+6. Create a Git tag (e.g. 1.1.2) on the master branch with the GitHub release note and correspond it to the new version.
 7. Make a PyPi release:
 
    ```shell

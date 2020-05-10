@@ -12,7 +12,7 @@ Release Instructions
 4. Push the version and host binary updates to the master branch.
 5. Verify that the buildbots are still green.
 6. Create a git tag on the master branch with the GitHub release note and correspond it to the new version.
-7. Make a PyPI release:
+7. Make a PyPi release:
 
    ```shell
    $ rm dist/*
@@ -28,17 +28,18 @@ installed with pip
    $ pip install twine wheel
    ```
 
-8. NuGet release from Azure DevOps to push the latest Python worker to MyGet.
-    - Go to Azure DevOps -> Release -> Latest Master Build -> Deploy (Push to MyGet)
+8. Release the NuGet artifact to MyGet
+    - Push a new branch with the name `release/2.0.xxxxx` and `release/3.0.xxxxx` in the repository.
+    - Wait for the build success
+    - **Azure DevOps** -> **Releases** -> `release/x.x.xxxxx` branch -> **Publish Worker Environment NuGet** -> **Deploy**
 
-9. Update the Function Host.
-    - Example PR: https://github.com/Azure/azure-functions-host/pull/5192/files
+9. Update Python Worker artifact version in Azure Functions Host
+    - For v2 release: in branch **v2.x**, [build/python.props](https://github.com/Azure/azure-functions-host/blob/v2.x/build/python.props)
+    - For v3 release: in branch **dev**, [build/python.props](https://github.com/Azure/azure-functions-host/blob/dev/build/python.props)
 
-[Deprecated] 10. Update the Docker Image.
-    - Example PR: https://github.com/Azure/azure-functions-docker/pull/153/files
-
-11. Update the Core-Tools.
-    - Example PR: https://github.com/Azure/azure-functions-core-tools/pull/1640/files
+10. Update Python Worker artifact version in Azure Functions Core Tools
+    - For v2 release: in branch **dev**, [src/Azure.Functions.Cli/Azure.Functions.Cli.csproj](https://github.com/Azure/azure-functions-core-tools/blob/dev/src/Azure.Functions.Cli/Azure.Functions.Cli.csproj#L116)
+    - For v3 release: in branch **v3.x**, [src/Azure.Functions.Cli/Azure.Functions.Cli.csproj](https://github.com/Azure/azure-functions-core-tools/blob/v3.x/src/Azure.Functions.Cli/Azure.Functions.Cli.csproj#L130)
 
 ### Checks before release
 - [ ] Update the version field in setup.py
@@ -46,3 +47,8 @@ installed with pip
 - [ ] Inspect the build pipeline artifact and make sure everything you want is in there
 - [ ] Tag the master branch
 - [ ] Make a release note on GitHub
+
+### Checks when releasing to Azure Functions Host & Azure Functions Core Tools
+- [ ] Push a `release/2.x.xxxxx` and `release/3.x.xxxxx` branches in repository
+- [ ] Update the artifact version in Azure Functions Host
+- [ ] Update the artifact version in Azure Functions Core Tools

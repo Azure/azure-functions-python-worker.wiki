@@ -38,3 +38,13 @@ The reason of making this decision is for the ease of continuous update in Azure
 ```python
 getattr(azure.functions, '__version__', '< 1.2.1')
 ```
+
+### Linux System / Third-Party Libraries
+The V2 Function apps are running on Debian Stretch.
+The V3 Function apps are running on Debian Buster.
+
+Here is a table of preinstalled libraries in Python Worker images
+|    | Python 3.6                                                                                                                           | Python 3.7                                                                                                                           | Python 3.8                                                                                                                          |
+|----|--------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| v2 | [Dockerfile](https://github.com/Azure/azure-functions-docker/blob/master/host/2.0/stretch/amd64/python/python36/python36.Dockerfile) | [Dockerfile](https://github.com/Azure/azure-functions-docker/blob/master/host/2.0/stretch/amd64/python/python37/python37.Dockerfile) |                                                                                                                                     |
+| v3 | [Dockerfile](https://github.com/Azure/azure-functions-docker/blob/master/host/3.0/buster/amd64/python/python36/python36.Dockerfile)  | [Dockerfile](https://github.com/Azure/azure-functions-docker/blob/master/host/3.0/buster/amd64/python/python37/python37.Dockerfile)  | [Dockerfile](https://github.com/Azure/azure-functions-docker/blob/master/host/3.0/buster/amd64/python/python38/python38.Dockerfile) |

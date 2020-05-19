@@ -40,7 +40,9 @@ getattr(azure.functions, '__version__', '< 1.2.1')
 ```
 
 ### Linux System / Third-Party Libraries
+
 The V2 Function apps are running on Debian Stretch.
+
 The V3 Function apps are running on Debian Buster.
 
 Here is a table of preinstalled libraries in Python Worker images

@@ -1,4 +1,4 @@
-There are a few libraries which comes with the Python Function App runtime.
+There are a few libraries come with the Python Function App runtime.
 
 ### Tl;dr
 ```

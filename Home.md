@@ -13,6 +13,7 @@ Developer Topics
 Troubleshooting Guides
 ======================
 * [Module Not Found Issues](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues)
+* [Cannot Import Name 'cygrpc' From 'grpc._cython'](https://github.com/Azure/azure-functions-python-worker/wiki/Cannot-import-name-'cygrpc'-from-'grpc._cython')
 
 Contributor Topics
 ==================

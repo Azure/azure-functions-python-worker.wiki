@@ -75,7 +75,7 @@ For input bindings the following class declaration is necessary:
 
 .. code-block:: python
 
-    class MyBindingInputConverter(azure.worker.bindings.meta.InConverter,
+    class MyBindingInputConverter(azure.functions.meta.InConverter,
                                   binding='mybinding'):
 
         @classmethod
@@ -107,7 +107,7 @@ For output bindings the following class declaration is necessary:
 
 .. code-block:: python
 
-    class MyBindingOutputConverter(azure.worker.bindings.meta.OutConverter,
+    class MyBindingOutputConverter(azure.functions.meta.OutConverter,
                                    binding='mybinding'):
 
         @classmethod

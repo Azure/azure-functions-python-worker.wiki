@@ -1,3 +1,5 @@
+Official Link: https://docs.microsoft.com/en-us/azure/azure-functions/functions-reference-python#preinstalled-libraries
+
 There are a few libraries come with the Python Function App runtime.
 
 ### Tl;dr

@@ -1,3 +1,5 @@
+Official Link: https://docs.microsoft.com/en-us/azure/azure-functions/recover-module-not-found?tabs=vscode
+
 There's a common issue when a new Python package is defined in requirements.txt, but after deployment, the Azure Functions keeps throwing **Exception: ModuleNotFoundError: No module named '<module_name>'**. There are a few things we can troubleshoot before creating a GitHub issue in this repository.
 
 ## Prerequisites

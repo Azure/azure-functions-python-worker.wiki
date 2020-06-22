@@ -1,5 +1,5 @@
 ### Affects on Python Functions Applications
-Some customers may be unaware of the **"cardinality"="many"** setting in their function.json file, and if the EventHub trigger only handles a single event, this will **BREAK**. 
+Some EventHub trigger may have **"cardinality"="many"** setting in their **function.json** file, and if the EventHub trigger only handles a single event, this will **BREAK**. 
 ```python
 import azure.functions as func
 

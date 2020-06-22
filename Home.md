@@ -14,6 +14,7 @@ Troubleshooting Guides
 ======================
 * [Module Not Found Issues](https://github.com/Azure/azure-functions-python-worker/wiki/Module-Not-Found-Issues)
 * [Cannot Import Name 'cygrpc' From 'grpc._cython'](https://github.com/Azure/azure-functions-python-worker/wiki/Cannot-import-name-'cygrpc'-from-'grpc._cython')
+* [EventHub Trigger 'list' object has no attribute 'get_body'](https://github.com/Azure/azure-functions-python-worker/wiki/'list'-object-has-no-attribute-'get_body'-in-EventHub-trigger)
 
 Contributor Topics
 ==================

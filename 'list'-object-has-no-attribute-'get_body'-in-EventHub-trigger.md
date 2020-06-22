@@ -9,7 +9,8 @@ Since the event parameter now has a proper list of events, instead of a single e
 
 ### How To Mitigate
 In EventHub triggers **function.json**, change the **cardinality** to **one**.
-Or change the EventHub trigger to process multiple events in one go.
+
+Alternatively, change the EventHub trigger to process multiple events in one go.
 from
 ```python
 def main(event: func.EventHubEvent):
@@ -21,5 +22,3 @@ def main(events: List[func.EventHubEvent]):
     for event in events:
         event.get_body()
 ```
-
-Sorry for the inconvenience, if you have more questions related to this issue, please let me know and comment below.

@@ -34,8 +34,8 @@ installed with pip
     - **Azure DevOps** -> **Releases** -> `release/x.x.xxxxx` branch -> **Publish Worker Environment NuGet** -> **Deploy**
 
 9. Update Python Worker artifact version in Azure Functions Host
-    - For v2 release: in branch **v2.x**, [build/python.props](https://github.com/Azure/azure-functions-host/blob/v2.x/build/python.props)
-    - For v3 release: in branch **dev**, [build/python.props](https://github.com/Azure/azure-functions-host/blob/dev/build/python.props)
+    - For v2 release: in branch **v2.x**, [build/python.props](https://github.com/Azure/azure-functions-host/blob/v2.x/build/python.props), [test\WebJobs.Script.Tests\WebJobs.Script.Tests.csproj](https://github.com/Azure/azure-functions-host/blob/v2.x/test/WebJobs.Script.Tests/WebJobs.Script.Tests.csproj)
+    - For v3 release: in branch **dev**, [build/python.props](https://github.com/Azure/azure-functions-host/blob/dev/build/python.props), [test\WebJobs.Script.Tests\WebJobs.Script.Tests.csproj](https://github.com/Azure/azure-functions-host/blob/dev/test/WebJobs.Script.Tests/WebJobs.Script.Tests.csproj)
 
 10. Update Python Worker artifact version in Azure Functions Core Tools
     - For v2 release: in branch **dev**, [src/Azure.Functions.Cli/Azure.Functions.Cli.csproj](https://github.com/Azure/azure-functions-core-tools/blob/dev/src/Azure.Functions.Cli/Azure.Functions.Cli.csproj#L116)

@@ -38,23 +38,17 @@ $ source worker_env/bin/activate
 $ cd azure-functions-python-worker
 ```
 
-5. Download WebHost binaries:
+5. Download setup.py extras_require **dev** packages:
+
+```shell
+$ pip install -U -e .[dev]
+```
+
+6. Download WebHost binaries:
 
 ```shell
 $ python setup.py develop
 $ python setup.py webhost
-```
-
-Currently, the WebHost dependency is specified as an Appveyor artifact
-url in ``WEBHOST_URL`` in ``setup.py``.
-
-Alternatively, download/build manually and then specify the full path to
-``Microsoft.Azure.WebJobs.Script.WebHost.dll`` either in the
-``PYAZURE_WEBHOST_PATH`` environment variable, or in the ``.testconfig`` (no quotes on around dll path) configuration file:
-
-```
-[webhost]
-dll = <path to Microsoft.Azure.WebJobs.Script.WebHost.dll>
 ```
 
 6. Create a test function app, obtain the ``AzureWebJobsStorage`` key, and various service connection strings and put them into ``.testconfig`` (no quotes on around ConnectionStrings):
@@ -65,13 +59,6 @@ storage_key = DefaultEndpointsProtocol=https;...
 cosmosdb_key = AccountEndpoint=https://endpoint.documents.azure.com:443/;...
 eventhub_key = Endpoint=sb://endpoint.servicebus.windows.net/;...
 servicebus_key = Endpoint=sb://endpoint.servicebus.windows.net/;...
-```
-
-7. Setup the 'azure' package in your new virtual environment
-   in development mode:
-
-```shell
-$ pip install -U -e .[dev]
 ```
 
 
@@ -93,7 +80,12 @@ $ cd azure-functions-python-worker
 3. Run tests with pytest:
 
 ```shell
+# test everything
 $ pytest
+# test specifc file : pytest <test.py file location>
+$ pytest tests/unittests/test_mock_eventhub_functions.py
+# test specific method : pytest <test.py file location>::<test class>::<test method>
+$ pytest tests/unittests/test_mock_eventhub_functions.py::TestEventHubMockFunctions::test_mock_eventhub_cardinality_one
 ```
 
 
@@ -118,6 +110,19 @@ $ cd azure-functions-python-worker
 $ python -m azure.worker.testutils <directory-with-python-functions>
 ```
 
+Testing with alternative Functions WebHost
+------------------------------------------
+Currently, the WebHost dependency is specified as an Appveyor artifact
+url in ``WEBHOST_URL`` in ``setup.py``.
+
+Alternatively, download/build manually and then specify the full path to
+``Microsoft.Azure.WebJobs.Script.WebHost.dll`` either in the
+``PYAZURE_WEBHOST_PATH`` environment variable, or in the ``.testconfig`` (no quotes on around dll path) configuration file:
+
+```
+[webhost]
+dll = <path to Microsoft.Azure.WebJobs.Script.WebHost.dll>
+```
 
 Building docs
 -------------

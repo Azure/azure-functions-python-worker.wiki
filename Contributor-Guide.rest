@@ -41,6 +41,7 @@ $ cd azure-functions-python-worker
 5. Download WebHost binaries:
 
 ```shell
+$ python setup.py develop
 $ python setup.py webhost
 ```
 

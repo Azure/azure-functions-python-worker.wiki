@@ -61,10 +61,10 @@ dll = <path to Microsoft.Azure.WebJobs.Script.WebHost.dll>
 
 ```
 [azure]
-storage_key = <AzureWebJobsStorage variable>
-cosmosdb_key = <CosmosDB_ConnectionString>
-eventhub_key = <EventHub_ConnectionString>
-servicebus_key = <ServiceBus_ConnectionString>
+storage_key = DefaultEndpointsProtocol=https;...
+cosmosdb_key = AccountEndpoint=https://endpoint.documents.azure.com:443/;...
+eventhub_key = Endpoint=sb://endpoint.servicebus.windows.net/;...
+servicebus_key = Endpoint=sb://endpoint.servicebus.windows.net/;...
 ```
 
 7. Setup the 'azure' package in your new virtual environment

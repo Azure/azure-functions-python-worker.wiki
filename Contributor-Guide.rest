@@ -7,9 +7,10 @@ Prerequisites
 
 You need to have the following installed on your system:
 
-1. Python 3.6.x
+1. Python 3.6.x+
 2. dotnetcore-sdk 2.x
-3. `azure-functions-core-tools 2.x <https://github.com/Azure/azure-functions-core-tools>`_
+3. `azure-functions-core-tools 2.x/3.x <https://github.com/Azure/azure-functions-core-tools>`_
+4. Export `CORE_TOOLS_EXE_PATH` to the installation path `Azure Functions Core Tools <https://github.com/Azure/azure-functions-core-tools>`_ (e.g. on macOS as installed by brew - /usr/local/bin/func)
 
 Setting up development environment
 ----------------------------------

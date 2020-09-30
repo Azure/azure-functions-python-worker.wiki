@@ -6,12 +6,18 @@ Release Instructions
 
 ### Please follow these steps in order to make a release
 
-1. Ensure that buildbots in the dev branch are green.
-2. Increase the version field in `setup.py`.
-3. Update `setup.py` to include latest host binaries when available for the current sprint (https://github.com/Azure/azure-functions-host/releases) and, if needed, update corresponding dotnet version in `azure-pipelines.yml`.
-4. Push the version and host binary updates to the master branch.
-5. Verify that the buildbots are still green.
-6. Create a Git tag (e.g. 1.1.2) on the master branch with the GitHub release note and correspond it to the new version.
+1. Ensure that build bots in the dev branch are green.
+2. Create a new release branch - `release/X.Y.Z` and checkout.
+    * We use a version of [GitHub flow](https://guides.github.com/introduction/flow/) for release - creating a branch for release.
+    * Use command `git flow release start <major>.<minor>.<patch>` to create a new local release branch.
+3. Increase the version field in `setup.py`.
+4. Update `setup.py` to include the latest host binaries when available for the current sprint (https://github.com/Azure/azure-functions-host/releases) and, if needed, update the corresponding dotnet version in `azure-pipelines.yml`.
+4. Push the commit with the new version to the `release/X.Y.Z` branch.
+    * Use command `git flow release publish <major>.<minor>.<patch>` to push the branch into remote repository.
+    * If the above command fails (either due to origin not set correctly or unavailable), please use `git push <remote-alias-pointing-to-azure>` to push the release branch to Azure.
+_Push the version and host binary updates to the master branch._
+5. Verify that the build bots are still green.
+6. Create a Git tag (e.g. 1.1.2) on the dev branch with the GitHub release note and correspond it to the new version.
 7. Make a PyPi release:
 
    ```shell

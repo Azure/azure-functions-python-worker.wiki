@@ -36,9 +36,9 @@ installed with pip
    ```
 
 8. Release the NuGet artifact to MyGet
-    - Push a new branch with the name `release/2.0.xxxxx` and `release/3.0.xxxxx` in the repository.
+    - Push a new branch with the name `release/2.X.Y.Z` and `release/3.X.Y.Z` in the repository.
     - Wait for the build success
-    - **Azure DevOps** -> **Releases** -> `release/x.x.xxxxx` branch -> **Publish Worker Environment NuGet** -> **Deploy**
+    - **Azure DevOps** -> **Releases** -> `release/x.X.Y.Z` branch -> **Publish Worker Environment NuGet** -> **Deploy**
 
 9. Update Python Worker artifact version in Azure Functions Host
     - For v2 release: in branch **v2.x**, [build/python.props](https://github.com/Azure/azure-functions-host/blob/v2.x/build/python.props) and [test/WebJobs.Script.Tests/WebJobs.Script.Tests.csproj](https://github.com/Azure/azure-functions-host/blob/v2.x/test/WebJobs.Script.Tests/WebJobs.Script.Tests.csproj)

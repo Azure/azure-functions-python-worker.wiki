@@ -17,8 +17,7 @@ Release Instructions
     * Use command `git flow release publish <major>.<minor>.<patch>` to push the branch into remote repository.
     * If the above command fails (either due to origin not set correctly or unavailable), please use `git push <remote-alias-pointing-to-azure>` to push the release branch to Azure.
 _Push the version and host binary updates to the master branch._
-5. Verify that the build bots are still green.
-    * Check the following pipelines
+5. Verify that the build bots are still green. Check the following pipelines:
     * [E2E CI pipeline](https://github.com/Azure/azure-functions-python-worker/actions?query=workflow%3A%22CI+E2E+tests%22)
     * [Unittests CI pipeline](https://github.com/Azure/azure-functions-python-worker/actions?query=workflow%3A%22CI+Unit+tests%22)
     * [Lint Codebase pipeline](https://github.com/Azure/azure-functions-python-worker/actions?query=workflow%3A%22Lint+Code+Base%22)

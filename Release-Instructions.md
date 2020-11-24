@@ -4,7 +4,7 @@ Release Instructions
 ### Try out the new release pipeline here
 https://azfunc.visualstudio.com/Azure%20Functions%20Python/_release?definitionId=4&view=mine&_a=releases
 1. Create a new release pipeline
-2. Fill in *NewWorkerVersion* parameter, for example, 1.1.8
+2. Fill in **NewWorkerVersion** parameter, for example, 1.1.8
 3. Deploy each step and go through instructions in manual intervention steps
 
 ### Flow

@@ -24,7 +24,7 @@ In **azure-functions-python-worker/python/test/worker.config.json**, change **de
     "WebJobs.Script.WebHost": {
       "commandName": "Project",
       "environmentVariables": {
-        "languageWorkers:language:workerDirectory": "C:/path/to/your/azure-functions-python-worker/python/test",
+        "languageWorkers:python:workerDirectory": "C:/path/to/your/azure-functions-python-worker/python/test",
         "languageWorkers:python:arguments": "-m ptvsd --host 0.0.0.0 --port 9091",
         "AzureWebJobsScriptRoot": "C:/path/to/your/functionapp/folder",
         "AzureWebJobsStorage": "a storage account connection string",

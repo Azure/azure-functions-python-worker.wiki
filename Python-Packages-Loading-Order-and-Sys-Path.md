@@ -67,6 +67,6 @@ here is the table to demonstrate which package is loaded.
 | Linux Dedicated/Premium | True | Use Worker Deps | Use Customer Deps |
 | Linux Dedicated/Premium | False | **Use Customer Deps** | Use Customer Deps |
 | Custom Container | True | Use Worker Deps | Use Customer Deps |
-| Custom Container | True  |  Use Worker Deps | **Use Worker Deps** |
+| Custom Container | False |  Use Worker Deps | **Use Worker Deps** |
 | Core Tools | True | Use Worker Deps | Use Customer Deps |
 | Core Tools | False |  Use Worker Deps | **Use Worker Deps** |

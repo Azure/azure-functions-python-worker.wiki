@@ -6,7 +6,7 @@ To fully isolate worker dependencies and ensure customer's code will use package
 The following sections are the scenarios when PYTHON_ISOLATE_WORKER_DEPENDENCIES is not set or it is set to False.
 
 ### Dependency Paths
-Python worker mainly works in three different SKU: Linux Consumption, Linux Dedicated and Core Tools (Local Dev).
+Python worker mainly works in three different SKU: Linux Consumption, Linux Dedicated, Custom Container (Docker), and Core Tools (Local Dev).
 A Python package can either be loaded from worker's dependencies or customer's dependencies:
    1. **Worker Dependencies Location**
       - In production: `/azure-functions-host/workers/python/3.7/LINUX/X64`
@@ -36,6 +36,16 @@ sys.path: [
 ]
 ```
 
+### Custom Containers
+In custom containers, the **customer's code will use worker's dependencies**.
+```
+sys.path: [
+    "/azure-functions-host/workers/python/3.7/LINUX/X64",  # Worker's dependency path
+    "/usr/local/lib/python3.7/site-packages",  # Customer's dependency path
+    "/home/site/wwwroot"  # Customer's Working Directory
+]
+```
+
 ### Core Tools
 In core tools, the **customer's code will use worker's dependencies**.
 ```
@@ -56,5 +66,7 @@ here is the table to demonstrate which package is loaded.
 | Linux Consumption | False | Use Worker Deps | **Use Worker Deps** |
 | Linux Dedicated/Premium | True | Use Worker Deps | Use Customer Deps |
 | Linux Dedicated/Premium | False | **Use Customer Deps** | Use Customer Deps |
+| Custom Container | True | Use Worker Deps | Use Customer Deps |
+| Custom Container | True  |  Use Worker Deps | **Use Worker Deps** |
 | Core Tools | True | Use Worker Deps | Use Customer Deps |
 | Core Tools | False |  Use Worker Deps | **Use Worker Deps** |

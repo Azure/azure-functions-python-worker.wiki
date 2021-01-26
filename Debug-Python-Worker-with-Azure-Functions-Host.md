@@ -12,7 +12,8 @@
 5. Install the **ptvsd** library to enable remote debug `pip install ptvsd~=4.3.2`
 
 ### Link Python Worker to Python Virtual Environment
-In **azure-functions-python-worker/python/test/worker.config.json**, change **defaultExecutablePath** to your virtual environment interpreter (e.g. C:/Users/uname/azure-functions-python-worker/.env/Scripts/python.exe)
+1. Run `pip install debugpy` in your virtual envrionment.
+2. In **azure-functions-python-worker/python/test/worker.config.json**, change **defaultExecutablePath** to your virtual environment interpreter (e.g. C:/Users/uname/azure-functions-python-worker/.env/Scripts/python.exe).
 
 ### Setup Azure Functions Host for debugging
 1. In your Azure Functions Host folder, open the **WebJobs.Script.sln** with Visual Studio.
@@ -25,7 +26,7 @@ In **azure-functions-python-worker/python/test/worker.config.json**, change **de
       "commandName": "Project",
       "environmentVariables": {
         "languageWorkers:python:workerDirectory": "C:/path/to/your/azure-functions-python-worker/python/test",
-        "languageWorkers:python:arguments": "-m ptvsd --host 0.0.0.0 --port 9091",
+        "languageWorkers:python:arguments": "-m debugpy --listen 127.0.0.1:9091",
         "AzureWebJobsScriptRoot": "C:/path/to/your/functionapp/folder",
         "AzureWebJobsStorage": "a storage account connection string",
         "AZURE_FUNCTIONS_ENVIRONMENT": "Development"

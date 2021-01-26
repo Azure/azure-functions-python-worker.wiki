@@ -67,4 +67,4 @@ You're now able to debug the function host using your local Python worker
 }
 ```
 
-First, in Visual Studio (WebJobs.Script.sln), start debugging the project **WebJobs.Script.WebHost**. Then in VSCode (azure-functions-python-worker), set breakpoints and hit **F5** to start remote debugging.
+5. Breakpoint `SendWorkerInitRequest`, start **WebJobs.Script.WebHost** with F5.

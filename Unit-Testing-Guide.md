@@ -1,8 +1,10 @@
 ### Prerequisites
 1. Create a virtual python environment under azure-functions-python-worker project directory (supports Python 3.6/3.7/3.8)
 2. Run `python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple -U -e .[dev]` to install the dependencies
-3. Run `python setup.py webhost` to download the WEBHOST defined in setup.py
-4. Test a case with `pytest ./tests/unittests/test_code_quality.py::TestCodeQuality::test_mypy`
+3. Run `python setup.py build` to generate grpc packages
+4. Run `python setup.py webhost` to download the WEBHOST defined in setup.py
+5. Run `python setup.py extension` to download the extension defined in setup.py
+6. Test a case with `pytest ./tests/unittests/test_code_quality.py::TestCodeQuality::test_mypy`
 
 Python functions for Azure can be tested like regular Python code using standard testing frameworks.  For most bindings it is possible to create a mock input object by creating an instance of an appropriate class from the ``azure.functions`` package.
 

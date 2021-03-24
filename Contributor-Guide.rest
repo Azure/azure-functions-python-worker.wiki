@@ -46,11 +46,13 @@ $ cd azure-functions-python-worker
 $ pip install -U -e .[dev]
 ```
 
-6. Download WebHost binaries:
+6. Build gRPC message, download WebHost binaries, and build Azure Functions extensions defined in setup.py:
 
 ```shell
 $ python setup.py develop
+$ python setup.py build
 $ python setup.py webhost
+$ python setup.py extension
 ```
 
 6. Create a test function app, obtain the ``AzureWebJobsStorage`` key, and various service connection strings and put them into ``.testconfig`` (no quotes on around ConnectionStrings):

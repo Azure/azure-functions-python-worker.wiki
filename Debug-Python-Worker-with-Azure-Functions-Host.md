@@ -9,7 +9,7 @@
 2. Activate the virtual environment in **azure-functions-python-worker/.env**
 3. Run `pip install -e path/to/azure-functions-python-library` to install an editable package of Functions Python library
 4. Run `pip install -e path/to/azure-functions-python-worker` to install an editable package of Functions Python worker
-5. Install the **ptvsd** library to enable remote debug `pip install ptvsd~=4.3.2`
+5. Install the **debugpy** library to enable remote debug `pip install debugpy`
 
 ### Link Python Worker to Python Virtual Environment
 1. Run `pip install debugpy` in your virtual envrionment.

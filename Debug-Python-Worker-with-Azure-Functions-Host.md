@@ -14,7 +14,7 @@
 7. Compile the .proto Protobuf definition into _pb2.py file `python setup.py build`
 
 ### Link Python Worker to Python Virtual Environment
-2. In **azure-functions-python-worker/python/test/worker.config.json**, change **defaultExecutablePath** to your virtual environment interpreter (e.g. C:/Users/uname/azure-functions-python-worker/.env/Scripts/python.exe).
+1. In **azure-functions-python-worker/python/test/worker.config.json**, change **defaultExecutablePath** to your virtual environment interpreter (e.g. C:/Users/uname/azure-functions-python-worker/.env/Scripts/python.exe).
 
 ### Setup Azure Functions Host for debugging
 1. In your Azure Functions Host folder, open the **WebJobs.Script.sln** with Visual Studio.

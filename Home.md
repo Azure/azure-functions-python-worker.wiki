@@ -8,6 +8,7 @@ Developer Topics
 * [Python Package Loading Order and Sys.path](https://github.com/Azure/azure-functions-python-worker/wiki/Python-Packages-Loading-Order-and-Sys-Path)
 * [Preinstalled Libraries](https://github.com/Azure/azure-functions-python-worker/wiki/Preinstalled-Python-Libraries)
 * [Binding API Reference](https://docs.microsoft.com/en-us/python/api/azure-functions/azure.functions?view=azure-python)
+* [Python Worker Indexing Pipeline](https://github.com/Azure/azure-functions-python-worker/wiki/Worker-Indexing-Pipeline)
 * [Unit Testing Guide](https://github.com/Azure/azure-functions-python-worker/wiki/Unit-Testing-Guide)
 * [E2E Testing Guide](https://github.com/Azure/azure-functions-python-worker/wiki/End-to-End-tests:-Publish-using-functions-core-tools)
 

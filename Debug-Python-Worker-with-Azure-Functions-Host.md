@@ -11,7 +11,7 @@
 4. Run `pip install -e path/to/azure-functions-python-worker` to install an editable package of Functions Python worker
 5. Install the **debugpy** library to enable remote debug `pip install debugpy`
 6. Install the worker dependencies `pip install -e .[dev]`
-7. Compile the .proto Protobuf definition into _pb2.py file `python setup.py build`
+7. Compile the .proto Protobuf definition into _pb2.py file `python setup.py build`. **Note:** If you have any .proto changes, make sure you update the .proto file.
 
 ### Link Python Worker to Python Virtual Environment
 In **azure-functions-python-worker/python/test/worker.config.json**, change **defaultExecutablePath** to your virtual environment interpreter (e.g. C:/Users/uname/azure-functions-python-worker/.env/Scripts/python.exe).

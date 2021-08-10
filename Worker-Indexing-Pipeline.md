@@ -3,7 +3,9 @@ The Python Worker is being modified to enable it to perform indexing on a functi
 ## Changes Needed For Implementation
 
 #### <ins> New GRPC Messages </ins>
-_**TODO: ADD LINK TO NEW MESSAGES IN PROTOBUF REPO ONCE PR IS APPROVED**_
+[Link to first GRPC Protobuf PR](https://github.com/Azure/azure-functions-language-worker-protobuf/pull/56)
+
+[Link to second GRPC Protobuf PR](https://github.com/Azure/azure-functions-language-worker-protobuf/pull/57)
 
 The first step to implement this pipeline is to ensure that proper communication logic is put in place between the host and the worker. To do this, we need new GRPC messages to handle worker indexing requests and responses. Here are the messages that have been created to facilitate this communication:
 

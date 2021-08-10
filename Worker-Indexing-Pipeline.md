@@ -77,6 +77,4 @@ async def _handle_functions_metadata_request(self, req):
 ```
 
 ***
-#### <ins> New file to house the indexing logic (ie. indexer.py?) </ins>
-* Function that can find the functions files
-* Function that can scan through the functions files and find all metadata
+#### <ins> New file to house the indexing logic </ins>

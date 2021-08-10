@@ -77,4 +77,10 @@ async def _handle_functions_metadata_request(self, req):
 ```
 
 ***
-#### <ins> New file to house the indexing logic </ins>
+#### <ins> New function in `loader.py` to house the indexing logic </ins>
+
+This function needs to find all script files within the given function app directory.
+
+From there, it needs to import the modules of each of these script files and check to see if they contain callable functions or not. 
+
+Finally, the callable functions needs to be indexed by storing the decorator parameters as defined binding and trigger objects.

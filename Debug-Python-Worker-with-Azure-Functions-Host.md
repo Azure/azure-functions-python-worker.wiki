@@ -2,7 +2,7 @@
 1. Clone this repo to your local machine
 2. Clone the [Python Library](https://github.com/Azure/azure-functions-python-library) repo to your local machine
 3. Clone the [Azure Functions Host](https://github.com/Azure/azure-functions-host) repo to your local machine
-4. Make sure your machine has installed Python 3.6/3.7/3.8 and .NETCore SDK 2.2/3.0
+4. Make sure your machine has installed Python 3.6/3.7/3.8 and .NETCore SDK 2.2/3.0/5.0 (install all at least 3.x and 5.x both)
 
 ### Create Python Virtual Environment
 1. Create a Python 3.6/3.7/3.8 virtual environment **.env** under azure-functions-python-worker `py -3.8 -m venv .env`

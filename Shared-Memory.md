@@ -7,7 +7,7 @@ By default, the data used between functions host and Python worker is transferre
 ### Diagrams
 
 Existing design
-![Existing design](https://microsoft-my.sharepoint.com/:i:/p/shbatr/EcOxzjAzMCBOq4wyACxpkbgB5dms7Yd4kuaGHFB-bmP-Ng?e=qP5YJq)
+![Existing design](https://github.com/Azure/azure-functions-python-worker/blob/dev/docs/sharedmemory_existing.png)
 
 Shared memory design
 ![Shared memory design](https://microsoft-my.sharepoint.com/:i:/p/shbatr/EaNuvbiDrq9BshA5gzOTAqMBhCXHlhI3vV-kpIFrLirkbw?e=0J1gW8)

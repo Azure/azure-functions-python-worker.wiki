@@ -1,4 +1,4 @@
-Welcome to the azure-functions-python-worker wiki!
+Welcome to the azure-functions-python-worker wiki! The v2 Programming Model for Azure Functions using Python is in Preview, to learn more about the new model and try it out today, see [V2 Programming Model for Azure Functions using Python]()
 
 Developer Topics
 ==================

@@ -4,5 +4,6 @@ To get started and create your first function, see the following articles
 * [Get started with VS Code](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-vs-code-python?pivots=python-mode-decorators)
 * [Get started with command prompt](https://learn.microsoft.com/en-us/azure/azure-functions/create-first-function-cli-python?pivots=python-mode-decorators&tabs=azure-cli%2Cbash)
 * [Code examples](https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-triggers-python)
+* [Blog post](https://techcommunity.microsoft.com/t5/azure-compute-blog/azure-functions-v2-python-programming-model/ba-p/3665168)
 
 To learn more about the model, see the [developer reference guide](https://learn.microsoft.com/en-us/azure/azure-functions/functions-reference-python?tabs=asgi%2Capplication-level&pivots=python-mode-decorators). Known limitations of the v2 model and recommended workarounds can be found in the [troubleshooting guide](https://learn.microsoft.com/en-us/azure/azure-functions/recover-python-functions?source=recommendations&tabs=vscode%2Cbash&pivots=python-mode-decorators).

@@ -11,9 +11,9 @@ In addition, we are committed to improving usability and make updates to the exp
 
 ### Support for Python 3.10 & 3.11
 
-Support for Python 3.10 is in [Public Preview](https://azure.microsoft.com/updates/public-preview-azure-functions-support-for-python-310-2/), and is planned to be Generally Available in February 2022.
+Support for Python 3.10 is in [Public Preview](https://azure.microsoft.com/updates/public-preview-azure-functions-support-for-python-310-2/), and is planned to be Generally Available in February 2023.
 
-Support for Python 3.11 is currently being worked on, and we will provide a timeline shortly.
+Support for Python 3.11 is currently being worked on, and we will provide a timeline in the near future.
 
 ### V2 Programming Model to be Generally Available
 

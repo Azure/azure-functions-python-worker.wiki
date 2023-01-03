@@ -6,6 +6,7 @@ This roadmap is an overview of what we are planning to work on and release in th
 - Support for Python 3.10 (Generally Available)
 - V2 Programming Model (Generally Available)
 - Support for Python 3.11 (Preview)
+- Support for M1 Macs (See [x86 emulation on ARM64](https://learn.microsoft.com/azure/azure-functions/functions-run-local?tabs=v4%2Cmacos%2Ccsharp%2Cportal%2Cbash#x86-emulation-on-arm64) for temporary workaround.)
 
 In addition, we are committed to improving usability and make updates to the experience consistently.
 

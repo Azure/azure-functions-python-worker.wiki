@@ -1,4 +1,11 @@
-Welcome to the azure-functions-python-worker wiki! The v2 Programming Model for Azure Functions using Python is in Preview, to learn more about the new model and try it out today, see [V2 Programming Model for Azure Functions using Python](https://github.com/Azure/azure-functions-python-worker/wiki/V2-Programming-Model-for-Azure-Functions-using-Python)
+Welcome to the azure-functions-python-worker wiki! 
+
+The v2 Programming Model for Azure Functions using Python is in Preview, to learn more about the new model and try it out today, see [V2 Programming Model for Azure Functions using Python](https://github.com/Azure/azure-functions-python-worker/wiki/V2-Programming-Model-for-Azure-Functions-using-Python)
+
+Azure Functions in Python: Roadmap and Goals
+==================
+
+* [Roadmap for next 3 months](https://github.com/Azure/azure-functions-python-worker/wiki/Roadmap)
 
 Developer Topics
 ==================

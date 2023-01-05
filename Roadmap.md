@@ -10,12 +10,12 @@ This roadmap is an overview of what we are planning to work on and release in th
 
 In addition, we are committed to improving usability and make updates to the experience consistently.
 
+### V2 Programming Model to be Generally Available
+
+The v2 Programming Model for Azure Functions is currently in [Public Preview](https://azure.microsoft.com/updates/public-preview-v2-programming-model-for-azure-functions-using-python/). To learn more about the v2 programming model, and try it out today, see [V2 Programming Model for Azure Functions using Python](https://aka.ms/pythonprogrammingmodel).
+
 ### Support for Python 3.10 & 3.11
 
 Support for Python 3.10 is in [Public Preview](https://azure.microsoft.com/updates/public-preview-azure-functions-support-for-python-310-2/), and is planned to be Generally Available in February 2023.
 
 Support for Python 3.11 is currently being worked on, and we will provide a timeline in the near future.
-
-### V2 Programming Model to be Generally Available
-
-The v2 Programming Model for Azure Functions is currently in [Public Preview](https://azure.microsoft.com/updates/public-preview-v2-programming-model-for-azure-functions-using-python/). To learn more about the v2 programming model, and try it out today, see [V2 Programming Model for Azure Functions using Python](https://aka.ms/pythonprogrammingmodel).

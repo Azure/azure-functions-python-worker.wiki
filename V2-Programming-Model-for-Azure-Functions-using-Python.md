@@ -1,3 +1,16 @@
+The v2 programming model is generally available as of Build 2023, and we are excited to have the community try it out!
+
+At the time of this announcement, certain development cycles are still ongoing and as a result, please note the dates for when these features will be live in all regions.
+
+* Azure Portal support (create and edit) - Early June
+* Retry context - Early July
+
+In addition to these features, we are continuing to iterate and improve the experience. Please let us know your feedback and report issues if they arise. Thank you for your ongoing support and patience! :)
+
+
+***
+
+
 The v2 programming model is designed to provide a development experience that is more familiar to Python developers. Key features include triggers and bindings declared as decorators, importing through blueprints, and support through easy to reference documentation. Note that leveraging the v2 programming model will provide an improved and seamless way to create functions, with the underlying deployment, debugging, and monitoring experience remaining the same.
 
 To get started and create your first function, see the following articles

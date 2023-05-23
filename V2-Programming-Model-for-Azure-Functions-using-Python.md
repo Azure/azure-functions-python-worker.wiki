@@ -1,7 +1,6 @@
 The v2 programming model is generally available as of Build 2023, and we are excited to have the community try it out!
 
 To use the newly released generally available version, please ensure you are using:
-* Host version 4.21.x+
 * Core Tools 4.21.1+
 * VS Code Azure Functions Extension <>+
 
@@ -10,7 +9,7 @@ At the time of this announcement, certain development cycles are still ongoing a
 * Azure Portal support (create and edit) - Early June
 * Retry context - Early July
 
-In addition to these features, we are continuing to iterate and improve the experience. Please let us know your feedback and report issues if they arise. Thank you for your ongoing support and patience! :)
+In addition to these features, we are continuing to iterate and improve the experience. Please [let us know](https://github.com/Azure/azure-functions-python-worker/discussions/1244) your feedback and report [issues](https://github.com/Azure/azure-functions-python-worker/issues) if they arise. Thank you for your ongoing support and patience! :)
 
 
 ***

@@ -1,7 +1,7 @@
 ### Introduction
 This article is demonstrating which package will be loaded when it is installed on both worker dependencies and customer dependencies. (e.g. azure.functions, google.protobuf, grpc).
 
-To fully isolate worker dependencies and ensure customer's code will use packages defined in their requirements.txt, please consider adding **PYTHON_ISOLATE_WORKER_DEPENDENCIES = true** to your app settings. In Python 3.9, this app setting is enabled by default.
+To fully isolate worker dependencies and ensure customer's code will use packages defined in their requirements.txt, please consider adding **PYTHON_ISOLATE_WORKER_DEPENDENCIES = true** to your app settings. 
 
 The following sections are the scenarios when PYTHON_ISOLATE_WORKER_DEPENDENCIES is not set or it is set to False.
 

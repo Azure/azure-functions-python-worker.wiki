@@ -2,11 +2,11 @@
 1. Clone this repo to your local machine
 2. Clone the [Python Library](https://github.com/Azure/azure-functions-python-library) repo to your local machine
 3. Clone the [Azure Functions Host](https://github.com/Azure/azure-functions-host) repo to your local machine
-4. Make sure your machine has installed Python 3.6/3.7/3.8 and .NETCore SDK 2.2/3.0/5.0 (install all at least 3.x and 5.x both)
+4. Make sure your machine has [installed Python](https://www.python.org/downloads/) [Version supported](https://learn.microsoft.com/en-us/azure/azure-functions/functions-versions?tabs=in-process%2Cv4&pivots=programming-language-python#languages), Visual Studio 2022 (Enterprise) - login with your MS account to activate the license and .NET 6.0 (can be installed from/with Visual Studio 2022 installer)
 
 ### Create Python Virtual Environment
-1. Create a Python 3.6/3.7/3.8 virtual environment **.env** under azure-functions-python-worker `py -3.8 -m venv .env`
-2. Activate the virtual environment in **azure-functions-python-worker/.env**
+1. Create a Python version virtual environment **.env** under azure-functions-python-worker `py -<version> -m venv .env`
+2. Activate the virtual environment in **azure-functions-python-worker/.env** `.env/Scripts/activate`
 3. Run `pip install -e path/to/azure-functions-python-library` to install an editable package of Functions Python library
 4. Run `pip install -e path/to/azure-functions-python-worker` to install an editable package of Functions Python worker
 5. Install the **debugpy** library to enable remote debug `pip install debugpy`
@@ -31,7 +31,9 @@ In **azure-functions-python-worker/python/test/worker.config.json**, change **de
         "AzureWebJobsScriptRoot": "C:/path/to/your/functionapp/folder",
         "AzureWebJobsStorage": "a storage account connection string",
         "FUNCTIONS_WORKER_RUNTIME": "python"
-        "AZURE_FUNCTIONS_ENVIRONMENT": "Development"
+        "AZURE_FUNCTIONS_ENVIRONMENT": "Development",
+        "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+        "AzureFunctionsJobHost__extensionBundle__downloadPath": "C:\\Users\\<user>\\.azure-functions-core-tools\\Functions\\ExtensionBundles\\Microsoft.Azure.Functions.ExtensionBundle"
       }
     }
   }
@@ -69,4 +71,4 @@ You're now able to debug the function host using your local Python worker
 }
 ```
 
-5. Breakpoint `SendWorkerInitRequest`, start **WebJobs.Script.WebHost** with F5.
+5. With **WebJobs.Script** solution opened in Visual Studio, open GrpcWorkerChannel.cs and put a breakpoint in method `SendWorkerInitRequest`, start **WebJobs.Script.WebHost** with F5.

@@ -2,7 +2,7 @@
 1. Clone this repo to your local machine
 2. Clone the [Python Library](https://github.com/Azure/azure-functions-python-library) repo to your local machine
 3. Clone the [Azure Functions Host](https://github.com/Azure/azure-functions-host) repo to your local machine
-4. Make sure your machine has [installed Python](https://www.python.org/downloads/) [Version supported](https://learn.microsoft.com/en-us/azure/azure-functions/functions-versions?tabs=in-process%2Cv4&pivots=programming-language-python#languages), Visual Studio 2022 (Enterprise) - login with your MS account to activate the license and .NET 6.0 (can be installed from/with Visual Studio 2022 installer)
+4. Make sure your machine has [installed Python Version](https://www.python.org/downloads/), [supported versions info here](https://learn.microsoft.com/en-us/azure/azure-functions/functions-versions?tabs=in-process%2Cv4&pivots=programming-language-python#languages), Visual Studio 2022 (Enterprise) - login with your MS account to activate the license and .NET 6.0 (can be installed from/with Visual Studio 2022 installer)
 
 ### Create Python Virtual Environment
 1. Create a Python version virtual environment **.env** under azure-functions-python-worker `py -<version> -m venv .env`

@@ -1,4 +1,4 @@
-#### Try the Automated Setup (Optional)
+### Try the Automated Setup (Optional)
 You can use our automation tool to streamline the setup process. Download and run the tool from the link below (available for Windows currently)
 
 [Download Automation Tool](https://pythone2ewizard.blob.core.windows.net/e2e-wizard/py_worker_e2e_setup_wizard.exe)

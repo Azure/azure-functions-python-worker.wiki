@@ -1,3 +1,10 @@
+#### Try the Automated Setup (Optional)
+You can use our automation tool to streamline the setup process. Download and run the tool from the link below (available for Windows currently)
+
+[Download Automation Tool](https://pythone2ewizard.blob.core.windows.net/e2e-wizard/py_worker_e2e_setup_wizard.exe)
+
+If you prefer to go through the setup steps manually, follow the instructions below.
+
 ### Prerequisites
 1. Clone this repo to your local machine
 2. Clone the [Python Library](https://github.com/Azure/azure-functions-python-library) repo to your local machine

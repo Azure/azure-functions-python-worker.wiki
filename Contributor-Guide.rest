@@ -37,7 +37,7 @@ $ source worker_env/bin/activate
 4. Change the directory to the root of the cloned repository:
 
 ```shell
-$ cd azure-functions-python-worker
+cd azure-functions-python-worker
 ```
 
 5. Download setup.py extras_require **dev** packages:

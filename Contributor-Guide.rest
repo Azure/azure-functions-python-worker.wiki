@@ -19,19 +19,19 @@ Setting up a development environment
 1. Clone the repository:
 
 ```shell
-$ git clone https://github.com/Azure/azure-functions-python-worker.git
+git clone https://github.com/Azure/azure-functions-python-worker.git
 ```
 
 2. Create a virtual environment:
 
 ```shell
-$ python3.6 -m venv worker_env
+python3.6 -m venv worker_env
 ```
 
 3. Activate the virtual environment:
 
 ```shell
-$ source worker_env/bin/activate
+source worker_env/bin/activate
 ```
 
 4. Change the directory to the root of the cloned repository:
@@ -43,16 +43,16 @@ cd azure-functions-python-worker
 5. Download setup.py extras_require **dev** packages:
 
 ```shell
-$ pip install -U -e .[dev]
+pip install -U -e .[dev]
 ```
 
 6. Build gRPC message, download WebHost binaries, and build Azure Functions extensions defined in setup.py:
 
 ```shell
-$ python setup.py develop
-$ python setup.py build
-$ python setup.py webhost
-$ python setup.py extension
+python setup.py develop
+python setup.py build
+python setup.py webhost
+python setup.py extension
 ```
 
 6. Create a test function app, obtain the ``AzureWebJobsStorage`` key, and various service connection strings and put them into ``.testconfig`` (no quotes on around ConnectionStrings):
@@ -74,24 +74,24 @@ Running tests
 1. Activate the dev virtual environment:
 
 ```shell
-$ source worker_env/bin/activate
+source worker_env/bin/activate
 ```
 
 2. Change the directory to the root of the cloned repository:
 
 ```shell
-$ cd azure-functions-python-worker
+cd azure-functions-python-worker
 ```
 
 3. Run tests with pytest:
 
 ```shell
 # test everything
-$ pytest
+pytest
 # test specifc file : pytest <test.py file location>
-$ pytest tests/unittests/test_mock_eventhub_functions.py
+pytest tests/unittests/test_mock_eventhub_functions.py
 # test specific method : pytest <test.py file location>::<test class>::<test method>
-$ pytest tests/unittests/test_mock_eventhub_functions.py::TestEventHubMockFunctions::test_mock_eventhub_cardinality_one
+pytest tests/unittests/test_mock_eventhub_functions.py::TestEventHubMockFunctions::test_mock_eventhub_cardinality_one
 ```
 
 
@@ -101,19 +101,19 @@ Running a web host to call test functions
 1. Activate the dev virtual environment:
 
 ```shell
-$ source worker_env/bin/activate
+source worker_env/bin/activate
 ```
 
 2. Change the directory to the root of the cloned repository:
 
 ```shell
-$ cd azure-functions-python-worker
+cd azure-functions-python-worker
 ```
 
 3. Start a local webhost:
 
 ```shell
-$ python -m azure.worker.testutils <directory-with-python-functions>
+python -m azure.worker.testutils <directory-with-python-functions>
 ```
 
 Testing with alternative Functions WebHost
@@ -136,23 +136,23 @@ Building docs
 1. Activate the dev virtual environment:
 
 ```shell
-$ source worker_env/bin/activate
+source worker_env/bin/activate
 ```
 
 2. Change the directory to the root of the cloned repository / docs:
 
 ```shell
-$ cd azure-functions-python-worker/docs
+cd azure-functions-python-worker/docs
 ```
 
 3. Ensure that `sphinx` package is installed:
 
 ```shell
-$ pip install sphinx
+pip install sphinx
 ```
 
 4. Build the docs!
 
 ```shell
-$ make html
+make html
 ```

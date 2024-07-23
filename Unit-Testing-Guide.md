@@ -1,6 +1,6 @@
 ### Prerequisites
 1. Create a virtual python environment under azure-functions-python-worker project directory (supports Python 3.6/3.7/3.8)
-2. Run `python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple -U -e .[dev]` to install the dependencies
+2. Run `python -m pip install -U -e .[dev]` to install the dependencies
 3. Run `cd tests && invoke -c test_setup build-protos` to generate grpc packages
 4. Run `invoke -c test_setup webhost` to download the WEBHOST defined in setup.py
 5. Run `invoke -c test_setup extension` to download the extension defined in setup.py

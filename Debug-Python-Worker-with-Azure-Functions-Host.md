@@ -62,10 +62,13 @@ You're now able to debug the function host using your local Python worker
     "configurations": [
         {
             "name": "Attach (Remote Debug)",
-            "type": "python",
             "request": "attach",
-            "port": 9091,
-            "host": "localhost"
+            "type": "debugpy",
+            "connect": {
+                "host": "localhost",
+                "port": 9091
+            },
+            "justMyCode": true
         }
     ]
 }

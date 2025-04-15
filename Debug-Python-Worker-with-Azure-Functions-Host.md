@@ -37,7 +37,7 @@ In **azure-functions-python-worker/python/test/worker.config.json**, change **de
         "languageWorkers:python:arguments": "-m debugpy --listen 127.0.0.1:9091",
         "AzureWebJobsScriptRoot": "C:/path/to/your/functionapp/folder",
         "AzureWebJobsStorage": "a storage account connection string",
-        "FUNCTIONS_WORKER_RUNTIME": "python"
+        "FUNCTIONS_WORKER_RUNTIME": "python",
         "AZURE_FUNCTIONS_ENVIRONMENT": "Development",
         "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
         "AzureFunctionsJobHost__extensionBundle__downloadPath": "C:\\Users\\<user>\\.azure-functions-core-tools\\Functions\\ExtensionBundles\\Microsoft.Azure.Functions.ExtensionBundle"

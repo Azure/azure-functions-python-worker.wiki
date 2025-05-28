@@ -1,5 +1,5 @@
-### Prerequisites
-1. Create a virtual python environment under azure-functions-python-worker project directory (supports Python 3.6/3.7/3.8)
+# Prerequisites
+1. Create a virtual python environment under azure-functions-python-worker project directory (supports Python 3.9 - 3.12)
 2. Run `python -m pip install -U -e .[dev]` to install the dependencies
 3. Run `cd tests && invoke -c test_setup build-protos` to generate grpc packages
 4. Run `invoke -c test_setup webhost` to download the WEBHOST defined in setup.py
@@ -8,6 +8,7 @@
 
 Python functions for Azure can be tested like regular Python code using standard testing frameworks.  For most bindings it is possible to create a mock input object by creating an instance of an appropriate class from the ``azure.functions`` package.
 
+## Unit Testing through Pytest
 For example, below is a mock test of an HttpTrigger function:
 
 **`myapp/__init__.py`**:
@@ -85,6 +86,53 @@ class TestFunction(unittest.TestCase):
         )
 ```
 
+## Unit Testing by calling the function directly
+With `azure-functions >= 1.21.0`, functions can also be called directly using the Python interpreter.
+This example shows how to unit test an HTTP trigger using the V2 programming model:
+
+**`function_app.py`**:
+
+```python
+import azure.functions as func
+import logging
+
+app = func.FunctionApp(http_auth_level=func.AuthLevel.ANONYMOUS)
+
+@app.route(route="http_trigger")
+def http_trigger(req: func.HttpRequest) -> func.HttpResponse:
+    return "Hello, World!"
+
+print(http_trigger(None))
+```
+
+This code can be tested by running `python function_app.py`, and it results in `Hello, World!`.
+
+This example shows how to unit test a timer trigger using the V2 programming model and calling the function directly:
+
+Please note that for testing a Timer or Blob function, you will need `azure-functions >= 1.24.0`.
+
+**`function_app.py`**:
+
+```python
+import azure.functions as func
+import logging
+
+app = func.FunctionApp()
+
+@app.timer_trigger(schedule="0 */5 * * * *", arg_name="myTimer", run_on_startup=False,
+              use_monitor=False) 
+def timer_trigger(myTimer: func.TimerRequest) -> str:
+    
+    if myTimer.past_due:
+        logging.info('The timer is past due!')
+
+    logging.info('Python timer trigger function executed.')
+    return "Success!"
+
+print(timer_trigger(func.TimerRequest()))
+```
+
+After running `python function_app.py`, `Success!` is output in the terminal.
 
 ### Troubleshooting
 

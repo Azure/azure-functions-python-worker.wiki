@@ -109,7 +109,7 @@ This code can be tested by running `python function_app.py`, and it results in `
 
 This example shows how to unit test a timer trigger using the V2 programming model and calling the function directly:
 
-Please note that for testing a Timer or Blob function, you will need `azure-functions >= 1.24.0`.
+Please note that for testing a Timer or Blob function, you will need `azure-functions >= 1.25.0`.
 
 **`function_app.py`**:
 

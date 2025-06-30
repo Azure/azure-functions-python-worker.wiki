@@ -1,13 +1,11 @@
 This page explains how to set up the development environment and run tests locally.
 
-.. contents:: :local:
-
 Prerequisites
 -------------
 
 You need to have the following installed on your system:
 
-1. Python 3.9.x+
+1. Python 3.10.x+
 2. dotnet 6.x+
 3. `azure-functions-core-tools <https://github.com/Azure/azure-functions-core-tools>`_
 4. Export ``CORE_TOOLS_EXE_PATH`` to the installation path `Azure Functions Core Tools <https://github.com/Azure/azure-functions-core-tools>`_ (e.g. on macOS as installed by brew - ``/usr/local/bin/func``)

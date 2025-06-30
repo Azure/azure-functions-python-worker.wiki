@@ -154,8 +154,17 @@ pip install sphinx
 make html
 ```
 
-Branch Naming Conventions
+
+Project Structure Overview
 -------------
-- ``dev``: this branch contains the logic for the ``azure-functions-runtime`` package. This is the most regularly updated branch.
-- ``dev-v1``: this branch contains the logic for the ``azure-functions-runtime-v1`` package.
-- ``dev-proxy``: this branch contains worker logic that is shipped with the host.
+`workers`: this directory holds the Python worker that's shipped as part of the host runtime
+* `azure_functions_worker`: host-worker contract and execution logic for Python 3.7 - 3.12
+* `proxy_worker`: host-worker contract ONLY for Python 3.13+
+
+`azure_functions_worker_v1`: this directory contains the azure-functions-runtime-v1 library code
+* `azure_functions_worker_v1`: worker execution logic ONLY for the V1 programming model for Python 3.13+
+
+`azure_functions_worker_v2`: this directory contains the azure-functions-runtime library code
+* `azure_functions_worker_v2`: worker execution logic ONLY for the V2 programming model for Python 3.13+
+
+Please refer to the Pull Request Checklist for more information on where to add changes. Mention one of the [CODEOWNERS](https://github.com/Azure/azure-functions-python-worker/blob/dev/CODEOWNERS) if further clarification is needed.
